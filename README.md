@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Visa** | Consulting & Analytics, MBA Intern - Summer 2027 | Atlanta, GA | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF091143W?s=gh-internships-2027) |
+| **Visa** | Consulting & Analytics, MBA Intern - Summer 2027 | Atlanta, GA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF091143W?s=gh-internships-2027) |
 | **Capital One** | Current PhD - Data Science Internship - Summer 2027 | McLean, VA | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R244287?s=gh-internships-2027) |
 | **Capital One** | Current Master's - Data Science Internship - Summer 2027 | McLean, VA | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R244285?s=gh-internships-2027) |
 | **MITRE** | Economic Research & Data Analytics Intern | Bedford, Massachusetts | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-mitre-R118139?s=gh-internships-2027) |
@@ -509,13 +509,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Wells Fargo** | 2028 Investment Banking Summer Internship – Early Careers (California) | SAN FRANCISCO, CA | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588587?s=gh-internships-2027) |
-| **Wells Fargo** | 2028 Investment Banking Summer Internship – Early Careers (Chicago/DC) | WASHINGTON, DC | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588594?s=gh-internships-2027) |
-| **Jabil** | HR Intern | Albuquerque, NM | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2473279?s=gh-internships-2027) |
+| **Wells Fargo** | 2028 Investment Banking Summer Internship – Early Careers (California) | SAN FRANCISCO, CA | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588587?s=gh-internships-2027) |
+| **Wells Fargo** | 2028 Investment Banking Summer Internship – Early Careers (Chicago/DC) | WASHINGTON, DC | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588594?s=gh-internships-2027) |
+| **Jabil** | HR Intern | Albuquerque, NM | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2473279?s=gh-internships-2027) |
 | **Wells Fargo** | 2028 Investment Banking Summer Internship – Early Careers | NEW YORK, NY | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588577?s=gh-internships-2027) |
 | **Robinhood** | Corporate Treasury Operations Intern (Summer 2027) | New York, NY | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-robinhood-8417835?s=gh-internships-2027) |
 | **Robinhood** | Finance and Strategy Intern | Menlo Park, CA | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-robinhood-8421830?s=gh-internships-2027) |
-| **Anduril** | 2027 Division Operations Intern | Costa Mesa, California, United... | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5312278007?s=gh-internships-2027) |
+| **Anduril** | 2027 Division Operations Intern | Costa Mesa, California, United... | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5312278007?s=gh-internships-2027) |
 | **Boston Scientific** | Supply Chain Material Management Intern | Maple Grove US-MN, United... | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-bostonscientific-563602813519128?s=gh-internships-2027) |
 | **Lucid Motors** | Business Operations Intern | Amsterdam, NH | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-lucidmotors-5306691007?s=gh-internships-2027) |
 | **Bosch Group** | Digital Marketing Intern - AI & Automation - Summer 2027 - Diablo Tools | Atlanta, GA | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-BoschGroup-744000164341348?s=gh-internships-2027) |
@@ -620,14 +620,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Visa** | AML & Transaction Monitoring, MBA Intern - Summer 2027 | Foster City, CA | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF091147W?s=gh-internships-2027) |
-| **Visa** | Corporate Strategy MBA Intern - Summer 2027 | San Francisco, CA | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF091130W?s=gh-internships-2027) |
-| **Visa** | Finance MBA Intern - Summer 2027 | San Francisco, CA | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF090972W?s=gh-internships-2027) |
-| **Intel** | Compiler Engineer Graduate Intern | US, California, Folsom | 7m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287520?s=gh-internships-2027) |
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | FL - Marianna | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113892?s=gh-internships-2027) |
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | FL - Tallahassee | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113900?s=gh-internships-2027) |
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | FL - Tampa | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113951?s=gh-internships-2027) |
-| **Adobe** | 2027 SAMI Intern – Adobe Sales Academy BDR | San Jose | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173029?s=gh-internships-2027) |
+| **Visa** | AML & Transaction Monitoring, MBA Intern - Summer 2027 | Foster City, CA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF091147W?s=gh-internships-2027) |
+| **Visa** | Corporate Strategy MBA Intern - Summer 2027 | San Francisco, CA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF091130W?s=gh-internships-2027) |
+| **Visa** | Finance MBA Intern - Summer 2027 | San Francisco, CA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF090972W?s=gh-internships-2027) |
+| **Intel** | Compiler Engineer Graduate Intern | US, California, Folsom | 13m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287520?s=gh-internships-2027) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | FL - Marianna | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113892?s=gh-internships-2027) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | FL - Tallahassee | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113900?s=gh-internships-2027) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | FL - Tampa | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1113951?s=gh-internships-2027) |
+| **Adobe** | 2027 SAMI Intern – Adobe Sales Academy BDR | San Jose | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173029?s=gh-internships-2027) |
 | **Robinhood** | Capital Markets Intern (Summer 2027) | New York, NY | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-robinhood-8417892?s=gh-internships-2027) |
 | **Robinhood** | Corporate and Commercial Legal Intern (Summer 2027) | Washington, DC | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-robinhood-8415840?s=gh-internships-2027) |
 | **Robinhood** | Crypto Legal Intern (Summer 2027) | Washington, DC | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-robinhood-8417792?s=gh-internships-2027) |
