@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Rockwell Automation** | Co-op, Embedded Software Engineer (Jun - Dec 2027) | United States of America... | 11m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-3473?s=gh-internships-2027) |
-| **Moog** | Intern, Quality Engineering | Torrance, CA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-19822?s=gh-internships-2027) |
+| **Rockwell Automation** | Co-op, Embedded Software Engineer (Jun - Dec 2027) | United States of America... | 19m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-3473?s=gh-internships-2027) |
+| **Moog** | Intern, Quality Engineering | Torrance, CA | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-19822?s=gh-internships-2027) |
 | **Ancestry** | Software Engineer – Observability, Co-op | Draper, Utah | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ancestry-careers-R003434?s=gh-internships-2027) |
 | **NCR Voyix** | Software Engineer Intern | ATLANTA, GA, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ncr-ext-us-R0158553?s=gh-internships-2027) |
 | **Bloom Energy** | MLOps Software Engineering Intern (MS/PhD) | San Jose, California | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25612?s=gh-internships-2027) |
@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Rockwell Automation** | Intern, Electrical Engineering | Chelmsford, Massachusetts,... | 11m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8341?s=gh-internships-2027) |
+| **Rockwell Automation** | Intern, Electrical Engineering | Chelmsford, Massachusetts,... | 19m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8341?s=gh-internships-2027) |
 | **Oshkosh Corporation** | Advanced Manufacturing Intern | McConnellsburg, Pennsylvania,... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49611?s=gh-internships-2027) |
 | **Bloom Energy** | Controls Engineering Intern | San Jose, California | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25629?s=gh-internships-2027) |
 | **Bloom Energy** | Electrical Engineering Intern, Microgrids | Fremont, California | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25723?s=gh-internships-2027) |
@@ -620,10 +620,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **RTX** | Next Gen Systems - Intern Summer 2027 - Onsite | IA-CEDAR RAPIDS | 36m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01887587?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | SC - Mullins | 48m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123256?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | NC - Fayetteville | 48m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123248?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | IL - Olympia Fields | 48m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1072528?s=gh-internships-2027) |
+| **RTX** | Next Gen Systems - Intern Summer 2027 - Onsite | IA-CEDAR RAPIDS | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01887587?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | SC - Mullins | 56m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123256?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | NC - Fayetteville | 56m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123248?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | IL - Olympia Fields | 56m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1072528?s=gh-internships-2027) |
 | **Bread Financial** | Intern - Enterprise Risk Management | Columbus, OH | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-alliancedata-breadfinancial-us-R1013426?s=gh-internships-2027) |
 | **KLA** | Human Resource Intern | MI Ann Arbor KLA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2639645?s=gh-internships-2027) |
 | **Rockwell Automation** | Intern, Product Management (Digital) | Mequon, Wisconsin, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-7261?s=gh-internships-2027) |
