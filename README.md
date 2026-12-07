@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Microsoft** | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Redmond, Washington, United States | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070001?s=gh-internships-2027) |
+| **Microsoft** | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Redmond, Washington, United States | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070001?s=gh-internships-2027) |
 | **Parsons** | Software Engineer Co-Op - TS/SCI | VA, Centreville, R187147 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R187147?s=gh-internships-2027) |
 | **Boston Dynamics** | Manufacturing Test Engineer Co-Op | Waltham | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3360?s=gh-internships-2027) |
 | **D. E. Shaw** | Software Developer Intern (New York) – Summer 2027 | New York | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/deshaw-5894?s=gh-internships-2027) |
@@ -620,12 +620,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Philips** | Intern - Service Operations – Bedford, MA – Summer 2027 | Bedford, Massachusetts, United... | 4m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596710?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | FL - Davenport | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124076?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | PA - Boyertown | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124077?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | WI - Green Bay | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124079?s=gh-internships-2027) |
+| **Philips** | Intern - Service Operations – Bedford, MA – Summer 2027 | Bedford, Massachusetts, United... | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596710?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | FL - Davenport | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124076?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | PA - Boyertown | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124077?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | WI - Green Bay | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124079?s=gh-internships-2027) |
 | **Tyson Foods** | 1st Shift- Maintenance Intern MG01- Clarksville Plant | Clarksville Plant -... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500675?s=gh-internships-2027) |
-| **AMETEK** | Aurora Operational Excellence Fall Intern IL 60504 | Aurora, US | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/successfactors-ametek-1419245600?s=gh-internships-2027) |
+| **AMETEK** | Aurora Operational Excellence Fall Intern IL 60504 | Aurora, US | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/successfactors-ametek-1419245600?s=gh-internships-2027) |
 | **ABB** | Finance Systems Intern- Summer 2027 | Fort Smith, Arkansas, United... | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054095?s=gh-internships-2027) |
 | **Parsons** | Fire Protection Engineer Intern - Summer 2027 | CA, Pasadena, R188315 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R188315?s=gh-internships-2027) |
 | **Parsons** | Transportation Engineering Co-op - Summer 2027 | OH, Akron, R188171 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R188171?s=gh-internships-2027) |
