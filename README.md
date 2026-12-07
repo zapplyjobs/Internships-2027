@@ -65,11 +65,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Analog Devices** | Test Engineering Intern | US, CA, San Jose, Rio Robles | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269868?s=gh-internships-2027) |
-| **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Princeton, New Jersey | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801235?s=gh-internships-2027) |
-| **CACI** | Systems Engineering Intern - Summer 2027 | Dulles, VA, US | 37m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335770?s=gh-internships-2027) |
-| **CACI** | Software Engineering Intern - Summer 2027 | Sarasota, FL, US | 37m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-332618?s=gh-internships-2027) |
-| **Bosch Group** | Quality Engineering Co-op 2027 | Pineville, NC | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-BoschGroup-744000165785707?s=gh-internships-2027) |
+| **Analog Devices** | Test Engineering Intern | US, CA, San Jose, Rio Robles | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269868?s=gh-internships-2027) |
+| **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Princeton, New Jersey | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801235?s=gh-internships-2027) |
+| **CACI** | Systems Engineering Intern - Summer 2027 | Dulles, VA, US | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335770?s=gh-internships-2027) |
+| **CACI** | Software Engineering Intern - Summer 2027 | Sarasota, FL, US | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-332618?s=gh-internships-2027) |
+| **Bosch Group** | Quality Engineering Co-op 2027 | Pineville, NC | 57m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-BoschGroup-744000165785707?s=gh-internships-2027) |
 | **Microsoft** | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Redmond, Washington, United States | 8h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070001?s=gh-internships-2027) |
 | **Rockwell Automation** | Co-op, Embedded Software Engineer (Jun - Dec 2027) | United States of America... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-3473?s=gh-internships-2027) |
 | **Parsons** | Software Engineer Co-Op - TS/SCI | VA, Centreville, R187147 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R187147?s=gh-internships-2027) |
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **S&P Global** | Machine Learning Engineer - Summer Intern 2027 | Cambridge, MA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-spgi-spgi-careers-331714?s=gh-internships-2027) |
+| **S&P Global** | Machine Learning Engineer - Summer Intern 2027 | Cambridge, MA | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-spgi-spgi-careers-331714?s=gh-internships-2027) |
 | **Cisco** | Business Analyst I (Intern) United States | San Jose California US | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024552?s=gh-internships-2027) |
 | **RTX** | Statistics & Data Analytics Intern - Summer 2027 | CT-EAST HARTFORD-ETC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891089?s=gh-internships-2027) |
 | **Vertex Pharmaceuticals** | Spring 2027 Co-op, People Research and Analytics, Human Resources | Boston, MA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31103?s=gh-internships-2027) |
@@ -287,8 +287,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Oshkosh Corporation** | Digital Manufacturing Intern - Summer | Oshkosh, Wisconsin, United States | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52493?s=gh-internships-2027) |
-| **RTX** | Materials & Processes and Mechanical Disciplines Engineering Intern (Summer 2027) (Onsite) | CT-EAST HARTFORD-ETC | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01871669?s=gh-internships-2027) |
+| **Oshkosh Corporation** | Digital Manufacturing Intern - Summer | Oshkosh, Wisconsin, United States | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52493?s=gh-internships-2027) |
+| **RTX** | Materials & Processes and Mechanical Disciplines Engineering Intern (Summer 2027) (Onsite) | CT-EAST HARTFORD-ETC | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01871669?s=gh-internships-2027) |
 | **GE Vernova** | Power Conversion and Storage Engineering Intern - Summer 2027-1 | Findlay Township | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061100?s=gh-internships-2027) |
 | **Intel** | GPU Compiler Engineering Intern | Oregon Hillsboro | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027) |
 | **WSP** | Mechanical Engineering Intern- Summer 2027 | Washington, DC, United States | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-wsp-100518?s=gh-internships-2027) |
@@ -398,11 +398,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Draper** | Systems Concepts & Design Intern (Summer 2027) | Cambridge, MA | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003210?s=gh-internships-2027) |
-| **ASML** | Internship - Thermal design | San Jose, CA, USA | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360184?s=gh-internships-2027) |
-| **Booz Allen Hamilton** | University - Summer 2027 Quantum Computing Research Intern | Washington, DC | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254832?s=gh-internships-2027) |
-| **Copart** | Technology Product Analyst Intern | Dallas, TX - Headquarters | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-copart-copart-JR113116?s=gh-internships-2027) |
-| **Microsoft** | Research Intern | United States | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200050324?s=gh-internships-2027) |
+| **Draper** | Systems Concepts & Design Intern (Summer 2027) | Cambridge, MA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003210?s=gh-internships-2027) |
+| **ASML** | Internship - Thermal design | San Jose, CA, USA | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360184?s=gh-internships-2027) |
+| **Booz Allen Hamilton** | University - Summer 2027 Quantum Computing Research Intern | Washington, DC | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254832?s=gh-internships-2027) |
+| **Copart** | Technology Product Analyst Intern | Dallas, TX - Headquarters | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-copart-copart-JR113116?s=gh-internships-2027) |
+| **Microsoft** | Research Intern | United States | 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200050324?s=gh-internships-2027) |
 | **Parsons** | Roadway Design Intern | FL, Altamonte Springs, R186466 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R186466?s=gh-internships-2027) |
 | **Vertex Pharmaceuticals** | Spring 2027 Co-op, Human-AI Work and Organization Design | Boston, MA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31108?s=gh-internships-2027) |
 | **Boston Dynamics** | Atlas VLA Research Intern | Waltham | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3317?s=gh-internships-2027) |
@@ -509,10 +509,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Capital One** | Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2028 | McLean, VA | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006809?s=gh-internships-2027) |
-| **Capital One** | Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 | New York, NY | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006748?s=gh-internships-2027) |
-| **Capital One** | Investment Banking Summer Internship Analyst - Capital Markets, Financing - Summer 2028 | New York, NY | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006805?s=gh-internships-2027) |
-| **Comcast** | Spring 2027 Accounting Intern | PA - Philadelphia | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R449815?s=gh-internships-2027) |
+| **Capital One** | Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2028 | McLean, VA | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006809?s=gh-internships-2027) |
+| **Capital One** | Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 | New York, NY | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006748?s=gh-internships-2027) |
+| **Capital One** | Investment Banking Summer Internship Analyst - Capital Markets, Financing - Summer 2028 | New York, NY | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006805?s=gh-internships-2027) |
+| **Comcast** | Spring 2027 Accounting Intern | PA - Philadelphia | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R449815?s=gh-internships-2027) |
 | **Clarios** | Operations Intern - St Joseph, MO DAP (Summer 2027) | MO | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51527?s=gh-internships-2027) |
 | **Boston Scientific** | Supply Chain Material Management Intern | Maple Grove US-MN, United... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-bostonscientific-563602813519128?s=gh-internships-2027) |
 | **Planate Management Group** | IT Operations Intern (Orlando, FL) | Florida City, Florida | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/trakstar-planate-fk0z4jt?s=gh-internships-2027) |
@@ -620,25 +620,25 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Trane Technologies** | Controls Technician INTERN | Carrollton, Texas | 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21168?s=gh-internships-2027) |
-| **Trane Technologies** | Controls Technician INTERN | Shreveport, Louisiana | 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21166?s=gh-internships-2027) |
-| **Magna** | Intern - Engineering Software | Southfield, Michigan, US | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00260232?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | AL - Talladega | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124475?s=gh-internships-2027) |
-| **Target** | Operations Manager (Starting Summer 2027) Upstream Distribution Center-Dekalb, IL | Dekalb, IL | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000447241?s=gh-internships-2027) |
-| **Philips** | Intern - Service Operations – Bedford, MA – Summer 2027 | Bedford, Massachusetts, United... | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596710?s=gh-internships-2027) |
-| **CrowdStrike** | Global Public Sector Launch Intern - Summer 2027 | Sunnyvale, CA | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30598?s=gh-internships-2027) |
-| **Bristol Myers Squibb** | MSAT Process Support Summer Intern | Bothell - WA - US | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609271?s=gh-internships-2027) |
-| **Tyson Foods** | 1st Shift- Maintenance Intern MG01- Clarksville Plant | Clarksville Plant -... | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500675?s=gh-internships-2027) |
-| **RTX** | Contracts Intern (Summer 2027) | NC-REMOTE | 47m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891220?s=gh-internships-2027) |
-| **PNC Financial Services** | Retail Banking Summer Intern Program - Financial Wellness Solutions | OH Cleveland | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pnc-external-R243713?s=gh-internships-2027) |
+| **Trane Technologies** | Controls Technician INTERN | Carrollton, Texas | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21168?s=gh-internships-2027) |
+| **Trane Technologies** | Controls Technician INTERN | Shreveport, Louisiana | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21166?s=gh-internships-2027) |
+| **Magna** | Intern - Engineering Software | Southfield, Michigan, US | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00260232?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | AL - Talladega | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124475?s=gh-internships-2027) |
+| **Target** | Operations Manager (Starting Summer 2027) Upstream Distribution Center-Dekalb, IL | Dekalb, IL | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000447241?s=gh-internships-2027) |
+| **Philips** | Intern - Service Operations – Bedford, MA – Summer 2027 | Bedford, Massachusetts, United... | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596710?s=gh-internships-2027) |
+| **CrowdStrike** | Global Public Sector Launch Intern - Summer 2027 | Sunnyvale, CA | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30598?s=gh-internships-2027) |
+| **Bristol Myers Squibb** | MSAT Process Support Summer Intern | Bothell - WA - US | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609271?s=gh-internships-2027) |
+| **Tyson Foods** | 1st Shift- Maintenance Intern MG01- Clarksville Plant | Clarksville Plant -... | 49m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500675?s=gh-internships-2027) |
+| **RTX** | Contracts Intern (Summer 2027) | NC-REMOTE | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891220?s=gh-internships-2027) |
+| **PNC Financial Services** | Retail Banking Summer Intern Program - Financial Wellness Solutions | OH Cleveland | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pnc-external-R243713?s=gh-internships-2027) |
 | **Intel** | AI and GPU Research Undergraduate Intern | California Santa Clara | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0289744?s=gh-internships-2027) |
 | **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | CO - Aurora | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124101?s=gh-internships-2027) |
 | **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | CT - Ansonia | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124089?s=gh-internships-2027) |
 | **Wells Fargo** | 2027 COO Chief Administrative Office Summer Internship - Early Careers | CHARLOTTE, NC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-556474?s=gh-internships-2027) |
 | **GE Vernova** | Strategic Sourcing Intern | Greenville | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5057337?s=gh-internships-2027) |
-| **AbbVie** | 2027 Clinical Pharmacology Intern (PhD) | North Chicago, IL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017276057?s=gh-internships-2027) |
-| **AbbVie** | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017276176?s=gh-internships-2027) |
-| **Bosch Group** | Logistics Technical Writing Internship | Pineville, NC | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-BoschGroup-744000165741529?s=gh-internships-2027) |
+| **AbbVie** | 2027 Clinical Pharmacology Intern (PhD) | North Chicago, IL | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017276057?s=gh-internships-2027) |
+| **AbbVie** | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017276176?s=gh-internships-2027) |
+| **Bosch Group** | Logistics Technical Writing Internship | Pineville, NC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-BoschGroup-744000165741529?s=gh-internships-2027) |
 | **ABB** | Finance Systems Intern- Summer 2027 | Fort Smith, Arkansas, United... | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054095?s=gh-internships-2027) |
 | **JPMorgan Chase** | Early Careers Intern Program Management - Program Manager, Senior Associate | Jersey City, NJ, United States | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814327?s=gh-internships-2027) |
 | **Nokia** | Passive Optical Network Intern | United States | 16h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-nokia-42544?s=gh-internships-2027) |
