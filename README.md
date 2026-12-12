@@ -177,7 +177,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Atoms** | AI Research Intern (BS/MS) | Mountain View, CA | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-atoms-8980560002?s=gh-internships-2027) |
-| **Atoms** | AI Research Intern (PhD) | San Francisco, CA | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-atoms-8980507002?s=gh-internships-2027) |
+| **Atoms** | AI Research Intern (PhD) | San Francisco, CA | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-atoms-8980507002?s=gh-internships-2027) |
 | **Truveta** | ML PhD Intern - LLMs & Generative AI | Seattle, WA | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-truveta-6290567004?s=gh-internships-2027) |
 | **CVS Health** | Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate) | CT - Hartford | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378?s=gh-internships-2027) |
 | **Genentech** | 2027 Summer Intern - Generative AI & Scientific Reasoning   AI for Biology Translation (AIBT) | South San Francisco | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131185?s=gh-internships-2027) |
@@ -287,12 +287,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Stanley Black & Decker** | Engineering Intern, Materials – Summer 2027 | Towson, MD, United States | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-internships-2027) |
+| **Stanley Black & Decker** | Engineering Intern, Materials – Summer 2027 | Towson, MD, United States | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-internships-2027) |
 | **Cisco** | Firmware Engineer II (Co-op) - United States | Maynard, Massachusetts, US | 16h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026913?s=gh-internships-2027) |
 | **Base Power** | Electrical Engineering Intern | San Carlos, CA | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-base-power-5b89ac7c-732a-460a-bf28-ed729ee057af?s=gh-internships-2027) |
 | **Base Power** | Hardware Engineering Intern | San Carlos, CA | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-base-power-805b2e2d-d067-4b40-8284-35d6f2a313a4?s=gh-internships-2027) |
 | **Vital Lyfe** | Mechanical Engineering Internship - Summer 2027 | Los Angeles - Greater Area | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-vital-lyfe-47fae5bd-29f1-4c67-ab09-071a34d5247a?s=gh-internships-2027) |
-| **Atoms** | Manufacturing Intern | San Francisco, CA | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-atoms-8980570002?s=gh-internships-2027) |
+| **Atoms** | Manufacturing Intern | San Francisco, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-atoms-8980570002?s=gh-internships-2027) |
 | **Oshkosh Corporation** | Test & Development Engineering Intern | Orrville, Ohio, United States | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49472?s=gh-internships-2027) |
 | **Analog Devices** | Design Evaluation Engineering Intern | US, MA, Wilmington | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R267483?s=gh-internships-2027) |
 | **Atoms** | Electrical Engineering Intern | San Francisco, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-atoms-8980582002?s=gh-internships-2027) |
@@ -315,7 +315,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Schweitzer Engineering Laboratories** | Electrical Engineering Intern | Minnesota Cloquet | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-selinc-sel-2026-25911?s=gh-internships-2027) |
 | **Veolia Environnement SA** | Project Engineering Intern | Minnetonka, MN | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166526449?s=gh-internships-2027) |
 | **Lockheed Martin** | Project Engineering Intern | King of Prussia, PA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478363429?s=gh-internships-2027) |
-| **Veolia Environnement SA** | Engineering Intern | West Orange, TX | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166517129?s=gh-internships-2027) |
+| **Veolia Environnement SA** | Engineering Intern | West Orange, TX | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166517129?s=gh-internships-2027) |
 | **Analog Devices** | Process Development Engineering Intern | US, MA, Chelmsford, Alpha | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269925?s=gh-internships-2027) |
 | **Menasha Corporation** | Industrial Engineering Intern | Neenah, Wisconsin | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16684?s=gh-internships-2027) |
 | **Menasha Corporation** | Engineering Intern | Alsip, Illinois | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16631?s=gh-internships-2027) |
@@ -620,7 +620,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 57m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-internships-2027) |
+| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-internships-2027) |
 | **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-internships-2027) |
 | **T-Mobile** | Summer 2027 Project Manager, Development Internship | Norton, Massachusetts | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ385506?s=gh-internships-2027) |
 | **T-Mobile** | Summer 2027 Network Build Standards & Vendor Management Internship | Frisco Texas | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ385246?s=gh-internships-2027) |
