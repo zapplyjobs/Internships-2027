@@ -252,7 +252,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **NVIDIA** | Agentic AI Engineer Intern - Summer 2027 | US, CA, Santa Clara | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028524?s=gh-internships-2027) |
 | **KLA** | Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and... | Ann Arbor, MI | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2642804?s=gh-internships-2027) |
 | **Honeywell** | Data Science Engineer (PhD Coop) | Atlanta, GA, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-honeywell-159328?s=gh-internships-2027) |
-| **AbbVie** | 2027 Agentic AI Intern (PhD) | Cambridge, MA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017228406?s=gh-internships-2027) |
+| **AbbVie** | 2027 Agentic AI Intern (PhD) | Cambridge, MA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017228406?s=gh-internships-2027) |
 | **T-Mobile** | Summer 2027 Data Science Internship | Frisco Texas | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384028?s=gh-internships-2027) |
 | **Federal Reserve System** | 2027 Summer Internship Program - Events Business Analyst Intern | Atlanta, GA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rb-frs-R-0000034103?s=gh-internships-2027) |
 | **Graco** | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota, USA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-graco-graco-careers-R0023530?s=gh-internships-2027) |
@@ -322,8 +322,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Hermeus** | Avionics Manufacturing Engineering Intern - Spring 2027 | Atlanta, GA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-hermeus-838b116b-4a15-4a9f-9f08-50f5d4d02246?s=gh-internships-2027) |
 | **Contoro Robotics** | Robotics Engineer Intern, Mechanical | Austin, TX | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-contoro-64b2ecb3-4136-47a1-af89-5a3b984d6645?s=gh-internships-2027) |
 | **Olsson** | Civil Engineering Internship- Site Design | Norfolk, NE | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-olsson-5464364008?s=gh-internships-2027) |
-| **ASML** | Internship - Electrical Engineer | Wilton, CT, USA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00357000?s=gh-internships-2027) |
-| **ASML** | Internship - Mechanical Engineer | Wilton, CT, USA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356680?s=gh-internships-2027) |
+| **ASML** | Internship - Electrical Engineer | Wilton, CT, USA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00357000?s=gh-internships-2027) |
+| **ASML** | Internship - Mechanical Engineer | Wilton, CT, USA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356680?s=gh-internships-2027) |
 | **ASML** | Internship- Co-Op: Test and Measurement Facilities (Electrical Engineer) | San Diego, CA, USA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00357421?s=gh-internships-2027) |
 | **Northrop Grumman** | 2027 H/W Electronics Engineering Intern – Apopka FL | United States-Florida-Apopka | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263120?s=gh-internships-2027) |
 | **Northrop Grumman** | 2027 H/W Mechanical Engineering Intern – Apopka FL | United States-Florida-Apopka | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263114?s=gh-internships-2027) |
@@ -385,7 +385,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BAE Systems** | Industrial Engineering Intern II, Summer 2027 - Austin, TX | Austin, Texas | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-bae-systems-131671BR?s=gh-internships-2027) |
 | **Intuitive** | Computer Vision Engineering Intern | Sunnyvale, CA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000165830379?s=gh-internships-2027) |
 | **Leidos** | Power Delivery Engineering Intern | Durham, NC | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00198282?s=gh-internships-2027) |
-| **AbbVie** | 2027 R&D Process Engineering Intern (PhD) | North Chicago, IL | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017287546?s=gh-internships-2027) |
+| **AbbVie** | 2027 R&D Process Engineering Intern (PhD) | North Chicago, IL | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017287546?s=gh-internships-2027) |
 | **Intel** | Electrical Validation Intern | US, Oregon, Hillsboro | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287287?s=gh-internships-2027) |
 
 <p align="center">Apply for more jobs at</p>
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Ascension** | Intern Respiratory Therapy | Milwaukee, WI | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-36464?s=gh-internships-2027) |
-| **Ascension** | Student RN Intern Medical Surgical | Hoffman Estates, IL | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-21472?s=gh-internships-2027) |
-| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Plainfield, Indiana | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-internships-2027) |
+| **Ascension** | Intern Respiratory Therapy | Milwaukee, WI | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-36464?s=gh-internships-2027) |
+| **Ascension** | Student RN Intern Medical Surgical | Hoffman Estates, IL | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-21472?s=gh-internships-2027) |
+| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Plainfield, Indiana | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-internships-2027) |
 | **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-internships-2027) |
 | **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-internships-2027) |
 | **GE Aerospace** | GE Aerospace Research - 2027 Internship:  Power Controls & Systems | Niskayuna | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-geaerospace-ge-externalsite-R5044534?s=gh-internships-2027) |
