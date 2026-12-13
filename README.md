@@ -223,7 +223,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 | Newark, CA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-lucidmotors-5290776007?s=gh-internships-2027) |
 | **KLA** | Installation OpEx Intern - Systems Modernization & AI Analytics | Ann Arbor, MI | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2643745?s=gh-internships-2027) |
 | **Cisco** | Business Analyst I (Intern) United States | San Jose California US | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024552?s=gh-internships-2027) |
-| **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-woven-by-toyota-11749443-9b77-4ab9-8f88-3a60a73fcbcd?s=gh-internships-2027) |
+| **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-woven-by-toyota-11749443-9b77-4ab9-8f88-3a60a73fcbcd?s=gh-internships-2027) |
 | **Cisco** | Business Analyst I (Intern) United States | San Jose, California | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-cisco-2024552?s=gh-internships-2027) |
 | **AeroVironment** | Data Analytics and GenAI Intern | Simi Valley, CA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-avav-avav-9513?s=gh-internships-2027) |
 | **AeroVironment** | Data Analytics and GenAI Intern | Albuquerque, NM | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-avav-avav-9515?s=gh-internships-2027) |
@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Stanley Black & Decker** | Engineering Intern, Materials – Summer 2027 | Towson, MD, United States | 46m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-internships-2027) |
+| **Stanley Black & Decker** | Engineering Intern, Materials – Summer 2027 | Towson, MD, United States | 52m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-internships-2027) |
 | **Cisco** | Firmware Engineer II (Co-op) - United States | Maynard, Massachusetts, US | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026913?s=gh-internships-2027) |
 | **Base Power** | Electrical Engineering Intern | San Carlos, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-base-power-5b89ac7c-732a-460a-bf28-ed729ee057af?s=gh-internships-2027) |
 | **Base Power** | Hardware Engineering Intern | San Carlos, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-base-power-805b2e2d-d067-4b40-8284-35d6f2a313a4?s=gh-internships-2027) |
@@ -381,7 +381,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Stantec** | Structural Engineering Internship (Summer 2027) | Cincinnati, OH, United States | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hdhl-1009203?s=gh-internships-2027) |
 | **BAE Systems** | Manufacturing Engineering Intern III (Summer 2027), Greenlawn, NY | Greenlawn, New York | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-bae-systems-131949BR?s=gh-internships-2027) |
 | **BAE Systems** | Industrial Engineering Intern II, Summer 2027 - Austin, TX | Austin, Texas | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-bae-systems-131671BR?s=gh-internships-2027) |
-| **KLA** | Electrical Engineering Intern | Milpitas, CA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2643759?s=gh-internships-2027) |
+| **KLA** | Electrical Engineering Intern | Milpitas, CA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2643759?s=gh-internships-2027) |
 | **NREL** | Graduate Intern (Year-Round) – Engineered Wood, Roll-to-Roll Processing, and Latex Report... | Golden, CO | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nrel-nlr-R14650?s=gh-internships-2027) |
 | **Bristol Myers Squibb** | Agentic AI & Enterprise Workflow Automation Intern | Princeton NJ US | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609336?s=gh-internships-2027) |
 | **Oshkosh Corporation** | Digital Manufacturing Intern - Summer | Oshkosh, Wisconsin, United States | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52493?s=gh-internships-2027) |
@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **General Motors** | 2027 Summer Intern - Warehouse Operations Intern | 3 Locations | 46m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-internships-2027) |
+| **General Motors** | 2027 Summer Intern - Warehouse Operations Intern | 3 Locations | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-internships-2027) |
 | **Bloom Energy** | Data Center Operations Intern (Business Operations and Strategy) | San Jose, California | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25478?s=gh-internships-2027) |
 | **Generac** | Operations Intern | Trenton, SC - USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generac-external-JR19048?s=gh-internships-2027) |
 | **Crane Co.** | Marketing & Communications Intern | Lynnwood, Washington | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103072?s=gh-internships-2027) |
@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-internships-2027) |
-| **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 45m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-internships-2027) |
+| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-internships-2027) |
+| **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-internships-2027) |
 | **T-Mobile** | Summer 2027 Project Manager, Development Internship | Norton, Massachusetts | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ385506?s=gh-internships-2027) |
 | **T-Mobile** | Summer 2027 Network Build Standards & Vendor Management Internship | Frisco Texas | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ385246?s=gh-internships-2027) |
 | **Harbinger Motors** | Intern, Zonal Control Modules | Garden Grove, CA | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-harbingermotors-5277649007?s=gh-internships-2027) |
