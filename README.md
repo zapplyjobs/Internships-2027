@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Northrop Grumman** | 2027 Intern Software Engineer | United States-Florida-Melbourne | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263952?s=gh-internships-2027) |
+| **Northrop Grumman** | 2027 Intern Software Engineer | United States-Florida-Melbourne | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263952?s=gh-internships-2027) |
 | **Zebra** | 2027 Summer Internship (US) - Software Engineer | Lincolnshire, Illinois | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103651?s=gh-internships-2027) |
 | **Carrier Global** | Building Automation Systems Engineer Intern - Summer | CAI26: ALC - Chicago, 2400... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-carrier-jobs-30222065?s=gh-internships-2027) |
 | **ASML** | Internship-EUV Software Engineer | San Diego, CA, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359439?s=gh-internships-2027) |
@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Stanley Black & Decker** | Engineering Intern, Materials – Summer 2027 | Towson, MD, United States | 57m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-internships-2027) |
+| **Stanley Black & Decker** | Engineering Intern, Materials – Summer 2027 | Towson, MD, United States | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-internships-2027) |
 | **Analog Devices** | Design Evaluation Engineering Intern | US, MA, Wilmington | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R267483?s=gh-internships-2027) |
 | **GE Vernova** | Engineering Intern - Power Conversion and Storage Summer 2027 | Findlay Township | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061655?s=gh-internships-2027) |
 | **Generac** | Operations Engineering Intern - Spring 2027 | Trenton, SC - USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generac-external-JR19047?s=gh-internships-2027) |
@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **General Motors** | 2027 Summer Intern - Warehouse Operations Intern | 3 Locations | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-internships-2027) |
+| **General Motors** | 2027 Summer Intern - Warehouse Operations Intern | 3 Locations | 41m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-internships-2027) |
 | **Bloom Energy** | Data Center Operations Intern (Business Operations and Strategy) | San Jose, California | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25478?s=gh-internships-2027) |
 | **Generac** | Operations Intern | Trenton, SC - USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generac-external-JR19048?s=gh-internships-2027) |
 | **Crane Co.** | Marketing & Communications Intern | Lynnwood, Washington | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103072?s=gh-internships-2027) |
@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-internships-2027) |
-| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-internships-2027) |
+| **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-internships-2027) |
+| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-internships-2027) |
 | **Ascension** | Intern Respiratory Therapy | Milwaukee, WI | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-36464?s=gh-internships-2027) |
 | **Merck & Co.** | 2027 Future Talent Program – Corporate Legal Transactions – Intern | USA - New Jersey - Rahway | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-msd-searchjobs-R430680?s=gh-internships-2027) |
 | **Thornton Tomasetti** | AI & Computer Vision Intern | New York, NY, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7675?s=gh-internships-2027) |
