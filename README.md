@@ -76,7 +76,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lunar Outpost** | Test Engineering Intern - Summer 2027 | Golden, Colorado | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-lunaroutpost-399?s=gh-internships-2027) |
 | **Lunar Outpost** | DevOps Intern - Summer 2027 | Golden, Colorado | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-lunaroutpost-420?s=gh-internships-2027) |
 | **Canyon AeroConnect** | Test Engineering Intern | Prescott, Arizona | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-166?s=gh-internships-2027) |
-| **Lockheed Martin** | Systems Engineering Intern | Sunnyvale, CA | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-internships-2027) |
+| **Lockheed Martin** | Systems Engineering Intern | Sunnyvale, CA | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-internships-2027) |
 | **General Motors** | 2027 Summer Intern – Software Engineer, AV/AI Platform | 3 Locations | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-internships-2027) |
 | **KLA** | Software Engineer Intern | Ann Arbor, MI | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2643014?s=gh-internships-2027) |
 | **Northrop Grumman** | 2027  Software Engineer Intern - Chantilly VA | United States-Virginia-Chantilly | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263870?s=gh-internships-2027) |
@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Eight Sleep** | Design Intern (New York) | New York City | 45m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-eightsleep-7a4e9c54-8d46-4577-922a-8f7398b711aa?s=gh-internships-2027) |
+| **Eight Sleep** | Design Intern (New York) | New York City | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-eightsleep-7a4e9c54-8d46-4577-922a-8f7398b711aa?s=gh-internships-2027) |
 | **Pinterest** | Product Manager Intern 2027 (USA) | San Francisco, CA, US | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-pinterest-8443069?s=gh-internships-2027) |
 | **Microsoft** | Research Intern - OneDrive and SharePoint | Redmond, Washington, United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070980?s=gh-internships-2027) |
 | **Intel** | RTL Design Engineer Intern | US, Texas, Austin | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0286697?s=gh-internships-2027) |
@@ -620,11 +620,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | WI - Wisconsin Rapids | 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130982?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | OH - Lakewood | 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130978?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | FL - Citrus Hills | 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130981?s=gh-internships-2027) |
-| **Analog Devices** | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | 14m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269887?s=gh-internships-2027) |
-| **Eight Sleep** | Creative Producer Intern 2027 (New York) | New York City | 37m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-eightsleep-27512baf-ad6f-4ad4-87e8-53e32e877d6a?s=gh-internships-2027) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | WI - Wisconsin Rapids | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130982?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | OH - Lakewood | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130978?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | FL - Citrus Hills | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130981?s=gh-internships-2027) |
+| **Analog Devices** | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | 21m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269887?s=gh-internships-2027) |
+| **Eight Sleep** | Creative Producer Intern 2027 (New York) | New York City | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-eightsleep-27512baf-ad6f-4ad4-87e8-53e32e877d6a?s=gh-internships-2027) |
 | **Microsoft** | Applied Sciences INTERN | United States | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200041777?s=gh-internships-2027) |
 | **NeuroSpark** | AI Hardware Optimization Engineer Intern | Santa Clara, CA | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-neurospark-ef320ab6-de30-40f6-bfdf-ebe648838ac3?s=gh-internships-2027) |
 | **NeuroSpark** | AI Inference & Training Framework Engineer Intern | Santa Clara, CA | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-neurospark-349c061d-1b7b-4876-acf0-57f53c7263ea?s=gh-internships-2027) |
