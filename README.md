@@ -76,7 +76,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lunar Outpost** | Test Engineering Intern - Summer 2027 | Golden, Colorado | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-lunaroutpost-399?s=gh-internships-2027) |
 | **Lunar Outpost** | DevOps Intern - Summer 2027 | Golden, Colorado | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-lunaroutpost-420?s=gh-internships-2027) |
 | **Canyon AeroConnect** | Test Engineering Intern | Prescott, Arizona | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-166?s=gh-internships-2027) |
-| **Lockheed Martin** | Systems Engineering Intern | Sunnyvale, CA | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-internships-2027) |
+| **Lockheed Martin** | Systems Engineering Intern | Sunnyvale, CA | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-internships-2027) |
 | **General Motors** | 2027 Summer Intern – Software Engineer, AV/AI Platform | 3 Locations | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-internships-2027) |
 | **Motorola Solutions** | Software Engineer Cybersecurity Services - 2027 Summer Internship | Missouri, US Offsite, More... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70364?s=gh-internships-2027) |
 | **KLA** | Software Engineer Intern | Ann Arbor, MI | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2643014?s=gh-internships-2027) |
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CVS Health** | Pharmacy Intern | KS - Overland Park | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130927?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | OH - Johnstown | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130929?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | NY - Wilton | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130930?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | KS - Overland Park | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130927?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | OH - Johnstown | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130929?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | NY - Wilton | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130930?s=gh-internships-2027) |
 | **Microsoft** | Applied Sciences INTERN | United States | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200041777?s=gh-internships-2027) |
 | **NeuroSpark** | AI Hardware Optimization Engineer Intern | Santa Clara, CA | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-neurospark-ef320ab6-de30-40f6-bfdf-ebe648838ac3?s=gh-internships-2027) |
 | **NeuroSpark** | AI Inference & Training Framework Engineer Intern | Santa Clara, CA | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-neurospark-349c061d-1b7b-4876-acf0-57f53c7263ea?s=gh-internships-2027) |
