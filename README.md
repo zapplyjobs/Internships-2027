@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CVS Health** | Pharmacy Intern | MA - Shrewsbury | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130949?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | FL - Saint Petersburg | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130950?s=gh-internships-2027) |
-| **CVS Health** | Pharmacy Intern | CA - Agoura Hills | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130953?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | MA - Shrewsbury | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130949?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | FL - Saint Petersburg | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130950?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | CA - Agoura Hills | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1130953?s=gh-internships-2027) |
 | **Microsoft** | Applied Sciences INTERN | United States | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200041777?s=gh-internships-2027) |
 | **NeuroSpark** | AI Hardware Optimization Engineer Intern | Santa Clara, CA | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-neurospark-ef320ab6-de30-40f6-bfdf-ebe648838ac3?s=gh-internships-2027) |
 | **NeuroSpark** | AI Inference & Training Framework Engineer Intern | Santa Clara, CA | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-neurospark-349c061d-1b7b-4876-acf0-57f53c7263ea?s=gh-internships-2027) |
@@ -636,9 +636,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lunar Outpost** | Crew Systems Intern - Summer 2027 | Golden, Colorado | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-lunaroutpost-419?s=gh-internships-2027) |
 | **Canyon AeroConnect** | Internship Repair Station - Electronics | Prescott, Arizona | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-175?s=gh-internships-2027) |
 | **Canyon AeroConnect** | Materials Handler Temp/Intern | Prescott, Arizona | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-187?s=gh-internships-2027) |
-| **Ascension** | Nursing Intern | Nashville, TN | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1281173?s=gh-internships-2027) |
-| **Ascension** | Nurse Intern Ortho Neuro | Wichita, KS | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-40497?s=gh-internships-2027) |
-| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | DeSoto, Texas | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-internships-2027) |
+| **Ascension** | Nursing Intern | Nashville, TN | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1281173?s=gh-internships-2027) |
+| **Ascension** | Nurse Intern Ortho Neuro | Wichita, KS | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-40497?s=gh-internships-2027) |
+| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | DeSoto, Texas | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-internships-2027) |
 | **ASML** | Internship- CS DUV Field Service Engineer | Austin, TX, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359936?s=gh-internships-2027) |
 | **Ascension** | Intern Respiratory Therapy | Milwaukee, WI | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-36464?s=gh-internships-2027) |
 | **JPMorgan Chase** | 2027 Corporate Tax Internship - Emerging Talent Program | Jersey City, NJ, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812023?s=gh-internships-2027) |
