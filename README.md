@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Red Bull** | 2027 Internship, Summer - Data Science | Morristown, NJ | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-RedBull-744000167090889?s=gh-internships-2027) |
+| **Red Bull** | 2027 Internship, Summer - Data Science | Morristown, NJ | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-RedBull-744000167090889?s=gh-internships-2027) |
 | **Leidos** | Business Systems AI Intern | 6314 Remote/Teleworker US | 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00199000?s=gh-internships-2027) |
 | **Analog Devices** | AI/ML Research Intern, Physical Intelligence (PhD) | MA Boston | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269545?s=gh-internships-2027) |
 | **Crowe** | Machine Learning Intern | Chicago, IL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71005?s=gh-internships-2027) |
@@ -620,7 +620,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Johnson Controls** | Controls Tech Intern | Columbia-South Carolina-United... | 7m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30286956?s=gh-internships-2027) |
+| **Johnson Controls** | Controls Tech Intern | Columbia-South Carolina-United... | 12m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30286956?s=gh-internships-2027) |
 | **Northrop Grumman** | 2027 Guidance Navigation Control Engineer Intern - Gilbert AZ | United States-Arizona-Gilbert | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264104?s=gh-internships-2027) |
 | **Red Bull** | 2027 Internship, Summer - Youth Programs Marketing | Harrison, NJ | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-RedBull-744000167091081?s=gh-internships-2027) |
 | **Red Bull** | 2027 Internship, Summer - Box Office | Harrison, NJ | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-RedBull-744000167091189?s=gh-internships-2027) |
@@ -628,12 +628,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **ABB** | Continuous Improvement Intern | Phoenix, Arizona, United States... | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052828?s=gh-internships-2027) |
 | **ABB** | Lean Challenge Intern Richmond, VA - Summer 2027 | Richmond, Virginia, United... | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052675?s=gh-internships-2027) |
 | **Applied Materials** | 2027 Spring Materials Engineering Co-op (Thin Film) - Doctorate (Gloucester, MA) | Gloucester,MA | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amat-external-R2630285?s=gh-internships-2027) |
-| **NBCUniversal** | KVDA  Tech Ops Internship | San Antonio, TEXAS | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-NBCUniversal3-744000167083010?s=gh-internships-2027) |
+| **NBCUniversal** | KVDA  Tech Ops Internship | San Antonio, TEXAS | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-NBCUniversal3-744000167083010?s=gh-internships-2027) |
 | **CVS Health** | Pharmacy Intern | CA - La Habra | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1132000?s=gh-internships-2027) |
 | **Leidos** | Technician Intern | Remote, US | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00199153?s=gh-internships-2027) |
 | **Amentum** | Medical Services Manager Intern (Skillbridge) | TX-El Paso | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0178048?s=gh-internships-2027) |
 | **CVS Health** | Pharmacy Intern | CA - Petaluma | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1131760?s=gh-internships-2027) |
-| **LLNL** | Faculty Mini Sabbatical Program - Summer 2027 | Livermore, CA | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017443076?s=gh-internships-2027) |
+| **LLNL** | Faculty Mini Sabbatical Program - Summer 2027 | Livermore, CA | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017443076?s=gh-internships-2027) |
 | **ColdQuanta** | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Louisville, Colorado | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workable-coldquanta-27D1E1EC6A?s=gh-internships-2027) |
 | **ColdQuanta** | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | Louisville, Colorado | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workable-coldquanta-588EF5FDD7?s=gh-internships-2027) |
 | **ColdQuanta** | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | Louisville, Colorado | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workable-coldquanta-08C5925B21?s=gh-internships-2027) |
@@ -656,7 +656,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Parsons** | Computer Engineer Internship (Summer 2027) | AL, Huntsville, R189637 | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R189637?s=gh-internships-2027) |
 | **ROWE Professional Services Company** | Surveying Interns - Summer 2027 | Myrtle Beach, South Carolina | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/trakstar-Rowepsc-fk0z4ny?s=gh-internships-2027) |
 | **SharkNinja** | APAC NPD Commercial Readiness Co-Op Spring 2027 | Needham, MA, United States | 17h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4736226006?s=gh-internships-2027) |
-| **Cox** | Internal Audit Intern | Atlanta GA | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cox-cox-external-career-site-1-R202683809?s=gh-internships-2027) |
+| **Cox** | Internal Audit Intern | Atlanta GA | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cox-cox-external-career-site-1-R202683809?s=gh-internships-2027) |
 | **Figure AI** | Systems Integration Engineer Intern \[Winter 2027\] | San Jose, CA | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-figureai-4736285006?s=gh-internships-2027) |
 | **Mistral AI** | Applied Scientist  (Internship) | San Francisco | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-mistral.ai-5aad1970-d552-4de6-a677-4ecee946508e?s=gh-internships-2027) |
 | **NBCUniversal** | NBC Connecticut Investigative & Consumer Intern - Summer 2027 | Hartford, Connecticut | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-NBCUniversal3-744000167014879?s=gh-internships-2027) |
