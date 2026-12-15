@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Unisys** | Software Engineer Intern | Eagan, MN, United States of America | 22m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-unisys-external-REQ575422?s=gh-internships-2027) |
+| **Unisys** | Software Engineer Intern | Eagan, MN, United States of America | 28m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-unisys-external-REQ575422?s=gh-internships-2027) |
 | **Leidos** | Missile Systems Engineer Intern | Huntsville, AL | 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00199060?s=gh-internships-2027) |
 | **Skydio** | Camera Systems Engineering Intern - Summer 2027 | San Mateo, California, United... | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-skydio-d0434556-f668-45f5-a20f-8cebc9565a52?s=gh-internships-2027) |
 | **ColdQuanta** | Summer 2027 Software Engineering Intern | Boulder, Colorado | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workable-coldquanta-C9C9A6A200?s=gh-internships-2027) |
@@ -510,7 +510,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Lockheed Martin** | Supply Chain Management Intern | Fort Worth, TX | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478497686?s=gh-internships-2027) |
-| **Veolia Environnement SA** | Plant Operations Intern-Water Technologies | Taylor, TX | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000167027196?s=gh-internships-2027) |
+| **Veolia Environnement SA** | Plant Operations Intern-Water Technologies | Taylor, TX | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000167027196?s=gh-internships-2027) |
 | **RNGD** | Marketing Internship (Paid) - Summer 2027 | Metairie, Louisiana | First seen 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-rngd-582?s=gh-internships-2027) |
 | **Franklin Electric** | Summer 2027 - IT Operations Intern | Fort Wayne, Indiana | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/pinpoint-franklin-electric-604400?s=gh-internships-2027) |
 | **Franklin Electric** | Indirect Sourcing & Procurement Intern | Fort Wayne, Indiana | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/pinpoint-franklin-electric-617287?s=gh-internships-2027) |
@@ -582,7 +582,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Bosch Group** | Logistics and Supply Chain intern | Fort Lauderdale, FL | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-BoschGroup-744000166046894?s=gh-internships-2027) |
 | **DV Trading** | Accounting Intern - Summer 2027 | Chicago | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-dvtrading-4761840005?s=gh-internships-2027) |
 | **Bosch Group** | Technical Marketing Intern - NPD - Summer 2027 - Diablo Tools | Atlanta, GA | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-BoschGroup-744000166045809?s=gh-internships-2027) |
-| **MongoDB** | 2027 - Finance Intern, San Francisco | San Francisco | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-mongodb-8462946?s=gh-internships-2027) |
+| **MongoDB** | 2027 - Finance Intern, San Francisco | San Francisco | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-mongodb-8462946?s=gh-internships-2027) |
 | **Minitab** | Marketing Intern- EMEA | Chicago, Illinois, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-minitab-8228415003?s=gh-internships-2027) |
 | **Aerospace Corporation** | 2027 Business Operations Intern | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aero-external-R017423?s=gh-internships-2027) |
 | **AstraZeneca** | Lung Cancer Marketing Intern | Gaithersburg - MD | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266076?s=gh-internships-2027) |
@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CVS Health** | Pharmacy Intern | OH - Findlay | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1132207?s=gh-internships-2027) |
-| **Johnson Controls** | Controls Tech Intern | Columbia-South Carolina-United... | 33m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30286956?s=gh-internships-2027) |
+| **CVS Health** | Pharmacy Intern | OH - Findlay | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1132207?s=gh-internships-2027) |
+| **Johnson Controls** | Controls Tech Intern | Columbia-South Carolina-United... | 38m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30286956?s=gh-internships-2027) |
 | **Red Bull** | 2027 Internship, Summer - Youth Programs Marketing | Harrison, NJ | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-RedBull-744000167091081?s=gh-internships-2027) |
 | **Red Bull** | 2027 Internship, Summer - Box Office | Harrison, NJ | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-RedBull-744000167091189?s=gh-internships-2027) |
 | **Red Bull** | 2027 Internship, Summer - Sales and Service | Harrison, NJ | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-RedBull-744000167089245?s=gh-internships-2027) |
@@ -657,13 +657,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Mistral AI** | Applied Scientist  (Internship) | San Francisco | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-mistral.ai-5aad1970-d552-4de6-a677-4ecee946508e?s=gh-internships-2027) |
 | **NBCUniversal** | NBC Connecticut Investigative & Consumer Intern - Summer 2027 | Hartford, Connecticut | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-NBCUniversal3-744000167014879?s=gh-internships-2027) |
 | **Schweitzer Engineering Laboratories** | IT Technician Intern | Indiana - West Lafayette | First seen 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-selinc-sel-2026-25247?s=gh-internships-2027) |
-| **Arrive Logistics** | Carrier Account Representative Intern | St. Paul | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-arrivelogistics-4537748009?s=gh-internships-2027) |
-| **Pivotal Software** | Internship, Quality (Spring 2027) | Palo Alto, CA | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-pivotal-29781cde-7907-45fa-91d2-5e48518ebfdd?s=gh-internships-2027) |
-| **Arrive Logistics** | Business Development Internship (Summer 2027) | Columbus | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-arrivelogistics-4537756009?s=gh-internships-2027) |
-| **Lockheed Martin** | Classified Cyber Security Intern- Grand Prairie, TX | Grand Prairie, TX | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478364978?s=gh-internships-2027) |
+| **Arrive Logistics** | Carrier Account Representative Intern | St. Paul | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-arrivelogistics-4537748009?s=gh-internships-2027) |
+| **Pivotal Software** | Internship, Quality (Spring 2027) | Palo Alto, CA | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-pivotal-29781cde-7907-45fa-91d2-5e48518ebfdd?s=gh-internships-2027) |
+| **Arrive Logistics** | Business Development Internship (Summer 2027) | Columbus | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-arrivelogistics-4537756009?s=gh-internships-2027) |
+| **Lockheed Martin** | Classified Cyber Security Intern- Grand Prairie, TX | Grand Prairie, TX | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478364978?s=gh-internships-2027) |
 | **Arrive Logistics** | Business Development Internship (Summer 2027) | Phoenix | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-arrivelogistics-4537758009?s=gh-internships-2027) |
 | **Xcimer Energy** | Summer 2027 Internship - Manufacturing | Denver, CO | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-xcimer-5b1bad22-07c6-423e-9fe5-33926f05fe44?s=gh-internships-2027) |
-| **Lockheed Martin** | Multifunctional IS Analyst - Intern | Eielson AFB, AK | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477501057?s=gh-internships-2027) |
+| **Lockheed Martin** | Multifunctional IS Analyst - Intern | Eielson AFB, AK | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477501057?s=gh-internships-2027) |
 | **Reframe Systems** | Dream Internship | Billerica, MA | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-reframesystems-884c94f5-d61a-4721-bffb-9cb1fe809f91?s=gh-internships-2027) |
 | **New York ISO** | Intern - Regulatory Affairs | Rensselaer, New York, United States | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-nyisointernships-5325994007?s=gh-internships-2027) |
 | **New York ISO** | Intern - External Communications | Rensselaer, New York, United States | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-nyisointernships-5325990007?s=gh-internships-2027) |
