@@ -620,10 +620,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Pataskala, Ohio | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.kohls.com/job/R508039/Early-Talent-2027-E-Fulfillment-Centers-Leadership-Management-Internship?utm_source=zapply) |
-| **Ascension** | Nurse Intern General Surgery Trauma | Wichita, KS | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS40492EXTERNALENUS/Nurse-Intern-General-Surgery-Trauma?utm_source=zapply) |
-| **Ascension** | Imaging Intern | Bartlesville, OK | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1304020EXTERNALENUS/Imaging-Intern?utm_source=zapply) |
-| **Ascension** | Clinical Intern | Nashville, TN | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38397EXTERNALENUS/Clinical-Intern?utm_source=zapply) |
+| **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Pataskala, Ohio | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.kohls.com/job/R508039/Early-Talent-2027-E-Fulfillment-Centers-Leadership-Management-Internship?utm_source=zapply) |
+| **Ascension** | Nurse Intern General Surgery Trauma | Wichita, KS | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS40492EXTERNALENUS/Nurse-Intern-General-Surgery-Trauma?utm_source=zapply) |
+| **Ascension** | Imaging Intern | Bartlesville, OK | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1304020EXTERNALENUS/Imaging-Intern?utm_source=zapply) |
+| **Ascension** | Clinical Intern | Nashville, TN | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38397EXTERNALENUS/Clinical-Intern?utm_source=zapply) |
 | **Intuitive** | Brand and Creative Studio Editor Intern | Sunnyvale, CA | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000168004689?utm_source=zapply) |
 | **T-Mobile** | Summer 2027 CSOC Internship | Bellevue Washington | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277?utm_source=zapply) |
 | **Brown & Brown Insurance** | Intern | Brentwood, TN, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Brentwood-TN-USA/Intern_R26_0000003876?utm_source=zapply) |
