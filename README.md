@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Intern | Brentwood, TN, USA | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Brentwood-TN-USA/Intern_R26_0000003876?utm_source=zapply) |
-| **T-Mobile** | Summer 2027 CSOC Internship | Bellevue Washington | 37m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277?utm_source=zapply) |
+| **Brown & Brown Insurance** | Intern | Brentwood, TN, USA | 36m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Brentwood-TN-USA/Intern_R26_0000003876?utm_source=zapply) |
+| **T-Mobile** | Summer 2027 CSOC Internship | Bellevue Washington | 46m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277?utm_source=zapply) |
 | **State Street** | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | BOSTON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658?utm_source=zapply) |
 | **Ascension** | Imaging Intern | Bartlesville, OK | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1304020EXTERNALENUS/Imaging-Intern?utm_source=zapply) |
 | **Intuitive** | Brand and Creative Studio Editor Intern | Sunnyvale, CA | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000168004689?utm_source=zapply) |
