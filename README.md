@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Intuitive** | Brand and Content Strategy Intern | Sunnyvale, CA | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000168004679?utm_source=zapply) |
+| **Intuitive** | Brand and Content Strategy Intern | Sunnyvale, CA | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000168004679?utm_source=zapply) |
 | **GE Vernova** | Supply Chain Intern | Parsippany | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Parsippany/Supply-Chain-Intern_R5050338?utm_source=zapply) |
 | **Federal Reserve System** | 2027 Summer Internship Program - Facilities Operations Intern | Atlanta, GA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://rb.wd5.myworkdayjobs.com/frs/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Facilities-Operations-Intern_R-0000033882?utm_source=zapply) |
 | **Federal Reserve System** | 2027 Summer Internship Program - Strategy and Risk Intern | Atlanta, GA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://rb.wd5.myworkdayjobs.com/frs/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Strategy-and-Risk-Intern_R-0000034090?utm_source=zapply) |
@@ -620,10 +620,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **State Street** | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | BOSTON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658?utm_source=zapply) |
-| **Brown & Brown Insurance** | Intern | Brentwood, TN, USA | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Brentwood-TN-USA/Intern_R26_0000003876?utm_source=zapply) |
-| **T-Mobile** | Summer 2027 CSOC Internship | Bellevue Washington | 41m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277?utm_source=zapply) |
-| **Intuitive** | Brand and Creative Studio Editor Intern | Sunnyvale, CA | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000168004689?utm_source=zapply) |
+| **State Street** | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | BOSTON | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658?utm_source=zapply) |
+| **Brown & Brown Insurance** | Intern | Brentwood, TN, USA | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Brentwood-TN-USA/Intern_R26_0000003876?utm_source=zapply) |
+| **T-Mobile** | Summer 2027 CSOC Internship | Bellevue Washington | 48m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277?utm_source=zapply) |
+| **Intuitive** | Brand and Creative Studio Editor Intern | Sunnyvale, CA | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000168004689?utm_source=zapply) |
 | **Johnson Controls** | BEST Sales Intern - Security Systems | Linthicum-Maryland-United... | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1?utm_source=zapply) |
 | **CVS Health** | Pharmacy Intern - Grad | OH - Olmsted Falls | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Olmsted-Falls/Pharmacy-Intern---Grad_R1135424?utm_source=zapply) |
 | **CVS Health** | Pharmacy Intern | FL - Greenacres | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Greenacres/Pharmacy-Intern_R1061357?utm_source=zapply) |
