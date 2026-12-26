@@ -16,7 +16,7 @@
 <p align="center">🚀 Internships across tech, business, healthcare, and more for students, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-10462-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-10460-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Hardware%20%26%20Engineering-1304-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware & Engineering">
   <img src="https://img.shields.io/badge/Companies-624-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170?utm_source=zapply) |
+| **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170?utm_source=zapply) |
 | **Tesla** | Internship, Software Engineer, Robotaxi (Summer 2027) | AUSTIN, TX, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291830?utm_source=zapply) |
 | **Tesla** | Internship, Manufacturing Test Engineering, Software (Summer 2027) | Palo Alto, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291706?utm_source=zapply) |
 | **Tesla** | Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291577?utm_source=zapply) |
@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 56m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
+| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
 | **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027) | Palo Alto, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291769?utm_source=zapply) |
 | **Tesla** | Internship, Electrical Engineer, Manufacturing Test (Summer 2027) | Palo Alto, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291604?utm_source=zapply) |
@@ -487,8 +487,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Micron Technology** | Intern - Design Engineer | San Jose, CA | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/Intern---Design-Engineer_JR120379?utm_source=zapply) |
 | **Visa** | Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking | Foster City, CA | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1?utm_source=zapply) |
 | **Amentum** | Intern - Electrical/Imagery Test & Design Engineer Spring Intern | AL-Huntsville | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Electrical-Imagery-Test---Design-Engineer-Spring-Intern_R0176177?utm_source=zapply) |
-| **Bose** | Audio Machine Learning Research Intern   Summer 2027 | US, MA - Framingham | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446?utm_source=zapply) |
 | **Plexus** | Intern - User Centered Design (Summer 2027) | Neenah, WI | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---User-Centered-Design--Summer-2027-_R041132?utm_source=zapply) |
+| **Bose** | Audio Machine Learning Research Intern   Summer 2027 | US, MA - Framingham | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446?utm_source=zapply) |
 | **Trane Technologies** | Mechanical Design Intern | La Crosse, Wisconsin | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126?utm_source=zapply) |
 | **Bristol Myers Squibb** | Undergraduate Intern, Computational Chemistry: Predictive Molecular Design | San Diego - CA - US | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/San-Diego---CA---US/Undergraduate-Intern--Computational-Sciences_R1609307?utm_source=zapply) |
 | **Bristol Myers Squibb** | Radiopharmaceutical Engineering and Design - Fall Co-op | Indianapolis - RayzeBio - IN | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417?utm_source=zapply) |
@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | Summer 2027  Intern: Field Supply Chain - Area Manager Corporate Intern | (USA) TX LANCASTER 08348 GROCERY | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-LANCASTER-08348-GROCERY/Summer-2027--Intern--Field-Supply-Chain---Area-Manager-Corporate-Intern_R-2617828?utm_source=zapply) |
+| **Walmart** | Summer 2027  Intern: Field Supply Chain - Area Manager Corporate Intern | (USA) TX LANCASTER 08348 GROCERY | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-LANCASTER-08348-GROCERY/Summer-2027--Intern--Field-Supply-Chain---Area-Manager-Corporate-Intern_R-2617828?utm_source=zapply) |
 | **Tencent** | Marketing Intern | California-Palo Alto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Marketing-Intern_R108206?utm_source=zapply) |
 | **Tesla** | Internship, Engineering, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292124?utm_source=zapply) |
 | **Tesla** | Internship, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292122?utm_source=zapply) |
@@ -600,8 +600,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kroger** | Summer 2027 Network Planning Intern-Supply Chain | Cincinnati, OH, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/259416?utm_source=zapply) |
 | **RTX** | Global Supply Chain Intern | CT-EAST HARTFORD-ETC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Global-Supply-Chain-Intern_01894939?utm_source=zapply) |
 | **Anduril** | 2027 Program Manager Intern | Honolulu, Hawaii, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007&utm_source=zapply) |
-| **Crowe** | Risk Intern | Chicago, IL | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Intern_R-71052?utm_source=zapply) |
 | **Comcast** | Spring 2027 Accounting Intern | PA - Philadelphia | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-3601-S-Broad-St/Spring-2027-Accounting-Intern_R449815?utm_source=zapply) |
+| **Crowe** | Risk Intern | Chicago, IL | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Intern_R-71052?utm_source=zapply) |
 | **Oshkosh Corporation** | Finance Intern | Oshkosh, Wisconsin, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Finance-Intern_R52699?utm_source=zapply) |
 | **Axos Bank** | Accounting Intern |  | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Accounting-Intern_JR6097?utm_source=zapply) |
 | **RTX** | Digital Technologies Project Management Office Operations Intern (Summer 2027) | IA-CEDAR RAPIDS | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Digital-Technologies-Project-Management-Office-Operations-Intern--Summer-2027-_01884834?utm_source=zapply) |
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036... | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WV-SOUTH-CHARLESTON-02036-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2685159?utm_source=zapply) |
-| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) IN SPENCER 00996 WAL-MART | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-SPENCER-00996-WAL-MART/Pharmacy-Pre-Grad-Intern---WM_R-2660790?utm_source=zapply) |
-| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) TX EDINBURG 00429 WM SUPER | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-EDINBURG-00429-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2665314?utm_source=zapply) |
+| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036... | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WV-SOUTH-CHARLESTON-02036-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2685159?utm_source=zapply) |
+| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) IN SPENCER 00996 WAL-MART | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-SPENCER-00996-WAL-MART/Pharmacy-Pre-Grad-Intern---WM_R-2660790?utm_source=zapply) |
+| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) TX EDINBURG 00429 WM SUPER | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-EDINBURG-00429-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2665314?utm_source=zapply) |
 | **ASML** | Internship- Logistics Time Studies | Wilton, CT, USA | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship--Logistics-Time-Studies_J-00362150?utm_source=zapply) |
 | **ASML** | Internship - Logistics Time Studies | Wilton, CT, USA | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
@@ -806,7 +806,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 10462 current opportunities from 624 companies**
+**🎯 10460 current opportunities from 624 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
