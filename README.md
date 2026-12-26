@@ -16,7 +16,7 @@
 <p align="center">🚀 Internships across tech, business, healthcare, and more for students, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-10461-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-10462-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Hardware%20%26%20Engineering-1304-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware & Engineering">
   <img src="https://img.shields.io/badge/Companies-624-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,10 +65,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170?utm_source=zapply) |
-| **Tesla** | Internship, Software Engineer, Robotaxi (Summer 2027) | AUSTIN, TX, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291830?utm_source=zapply) |
-| **Tesla** | Internship, Manufacturing Test Engineering, Software (Summer 2027) | Palo Alto, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291706?utm_source=zapply) |
-| **Tesla** | Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291577?utm_source=zapply) |
+| **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170?utm_source=zapply) |
+| **Tesla** | Internship, Software Engineer, Robotaxi (Summer 2027) | AUSTIN, TX, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291830?utm_source=zapply) |
+| **Tesla** | Internship, Manufacturing Test Engineering, Software (Summer 2027) | Palo Alto, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291706?utm_source=zapply) |
+| **Tesla** | Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291577?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineering Intern | Orlando, FL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478761923?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineering Intern | Orlando, FL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478758564?utm_source=zapply) |
 | **Parsons** | Software Engineer Co-Op - TS/SCI | VA, Centreville, R187147 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147?utm_source=zapply) |
@@ -287,10 +287,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
-| **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
-| **Tesla** | Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027) | Palo Alto, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291769?utm_source=zapply) |
-| **Tesla** | Internship, Electrical Engineer, Manufacturing Test (Summer 2027) | Palo Alto, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291604?utm_source=zapply) |
+| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 56m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
+| **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
+| **Tesla** | Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027) | Palo Alto, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291769?utm_source=zapply) |
+| **Tesla** | Internship, Electrical Engineer, Manufacturing Test (Summer 2027) | Palo Alto, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291604?utm_source=zapply) |
 | **Parsons** | Bridge Engineering Intern - Summer 2027 | NY, New York, R184234 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-New-York/Bridge-Engineering-Intern---Summer-2027_R184234?utm_source=zapply) |
 | **Parsons** | Bridge Engineering Intern - Summer 2027 | VA, Centreville, R187033 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Centreville/Bridge-Engineering-Intern---Summer-2027_R187033-1?utm_source=zapply) |
 | **Parsons** | Bridge Engineering Intern - Summer 2027 | MD, Baltimore, R187084 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---MD-Baltimore/Bridge-Engineering-Intern---Summer-2027_R187084?utm_source=zapply) |
@@ -398,9 +398,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Mechanical Design Engineer, Airbag & Steering (Summer 2027) | Fremont, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291745?utm_source=zapply) |
-| **Tesla** | Internship, Mechanical Design Engineer, Thermal Engineering (Summer 2027) | Fremont, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291635?utm_source=zapply) |
-| **Tesla** | Internship, Mechanical Design Engineer, Chassis Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291633?utm_source=zapply) |
+| **Tesla** | Internship, Mechanical Design Engineer, Airbag & Steering (Summer 2027) | Fremont, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291745?utm_source=zapply) |
+| **Tesla** | Internship, Mechanical Design Engineer, Thermal Engineering (Summer 2027) | Fremont, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291635?utm_source=zapply) |
+| **Tesla** | Internship, Mechanical Design Engineer, Chassis Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291633?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | UI/UX Designer Intern | Washington - Pullman | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/UI-UX-Designer-Intern_2026-24271?utm_source=zapply) |
 | **Parsons** | Roadway Design Intern | FL, Altamonte Springs, R186466 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---FL-Altamonte-Springs/Roadway-Design-Intern_R186466?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Research Intern - Business Development | Washington - Pullman | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Research-Intern---Business-Development_2026-19576-1?utm_source=zapply) |
@@ -487,9 +487,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Micron Technology** | Intern - Design Engineer | San Jose, CA | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/Intern---Design-Engineer_JR120379?utm_source=zapply) |
 | **Visa** | Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking | Foster City, CA | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1?utm_source=zapply) |
 | **Amentum** | Intern - Electrical/Imagery Test & Design Engineer Spring Intern | AL-Huntsville | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Electrical-Imagery-Test---Design-Engineer-Spring-Intern_R0176177?utm_source=zapply) |
+| **Bose** | Audio Machine Learning Research Intern   Summer 2027 | US, MA - Framingham | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446?utm_source=zapply) |
 | **Plexus** | Intern - User Centered Design (Summer 2027) | Neenah, WI | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---User-Centered-Design--Summer-2027-_R041132?utm_source=zapply) |
 | **Trane Technologies** | Mechanical Design Intern | La Crosse, Wisconsin | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126?utm_source=zapply) |
-| **Bose** | Audio Machine Learning Research Intern   Summer 2027 | US, MA - Framingham | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446?utm_source=zapply) |
 | **Bristol Myers Squibb** | Undergraduate Intern, Computational Chemistry: Predictive Molecular Design | San Diego - CA - US | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/San-Diego---CA---US/Undergraduate-Intern--Computational-Sciences_R1609307?utm_source=zapply) |
 | **Bristol Myers Squibb** | Radiopharmaceutical Engineering and Design - Fall Co-op | Indianapolis - RayzeBio - IN | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417?utm_source=zapply) |
 | **Micron** | Intern - Design Engineer | San Jose, California, United... | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.eightfold.ai/careers/job/46025469?utm_source=zapply) |
@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | Summer 2027  Intern: Field Supply Chain - Area Manager Corporate Intern | (USA) TX LANCASTER 08348 GROCERY | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-LANCASTER-08348-GROCERY/Summer-2027--Intern--Field-Supply-Chain---Area-Manager-Corporate-Intern_R-2617828?utm_source=zapply) |
+| **Walmart** | Summer 2027  Intern: Field Supply Chain - Area Manager Corporate Intern | (USA) TX LANCASTER 08348 GROCERY | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-LANCASTER-08348-GROCERY/Summer-2027--Intern--Field-Supply-Chain---Area-Manager-Corporate-Intern_R-2617828?utm_source=zapply) |
 | **Tencent** | Marketing Intern | California-Palo Alto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Marketing-Intern_R108206?utm_source=zapply) |
 | **Tesla** | Internship, Engineering, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292124?utm_source=zapply) |
 | **Tesla** | Internship, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292122?utm_source=zapply) |
@@ -620,14 +620,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036... | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WV-SOUTH-CHARLESTON-02036-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2685159?utm_source=zapply) |
-| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) IN SPENCER 00996 WAL-MART | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-SPENCER-00996-WAL-MART/Pharmacy-Pre-Grad-Intern---WM_R-2660790?utm_source=zapply) |
-| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) TX EDINBURG 00429 WM SUPER | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-EDINBURG-00429-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2665314?utm_source=zapply) |
+| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036... | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WV-SOUTH-CHARLESTON-02036-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2685159?utm_source=zapply) |
+| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) IN SPENCER 00996 WAL-MART | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-SPENCER-00996-WAL-MART/Pharmacy-Pre-Grad-Intern---WM_R-2660790?utm_source=zapply) |
+| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) TX EDINBURG 00429 WM SUPER | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-EDINBURG-00429-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2665314?utm_source=zapply) |
 | **ASML** | Internship- Logistics Time Studies | Wilton, CT, USA | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship--Logistics-Time-Studies_J-00362150?utm_source=zapply) |
 | **ASML** | Internship - Logistics Time Studies | Wilton, CT, USA | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147?utm_source=zapply) |
-| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
-| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Merritt Island, FL, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291909?utm_source=zapply) |
-| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Delray Beach, FL, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291908?utm_source=zapply) |
+| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
+| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Merritt Island, FL, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291909?utm_source=zapply) |
+| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Delray Beach, FL, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291908?utm_source=zapply) |
 | **Ascension** | Nurse Intern Observation Telemetry | Wichita, KS | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS40499EXTERNALENUS/Nurse-Intern-Observation-Telemetry?utm_source=zapply) |
 | **JLL** | Engineering Summer 2027 Internship - Brooklyn, NY | Brooklyn, NY | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Brooklyn-NY/Engineering-Summer-2027-Internship---Brooklyn--NY_REQ555040?utm_source=zapply) |
 | **JLL** | Data Center Engineering & Project Management Summer 2027 Internship - Bear, DE | Bear, DE | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1?utm_source=zapply) |
@@ -806,7 +806,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 10461 current opportunities from 624 companies**
+**🎯 10462 current opportunities from 624 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
