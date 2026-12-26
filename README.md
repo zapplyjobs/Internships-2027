@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 4m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
+| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
 | **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027) | Palo Alto, CA, United States | First seen 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291769?utm_source=zapply) |
 | **Tesla** | Internship, Electrical Engineer, Manufacturing Test (Summer 2027) | Palo Alto, CA, United States | First seen 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291604?utm_source=zapply) |
@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **ASML** | Internship- Logistics Time Studies | Wilton, CT, USA | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship--Logistics-Time-Studies_J-00362150?utm_source=zapply) |
-| **ASML** | Internship - Logistics Time Studies | Wilton, CT, USA | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147?utm_source=zapply) |
+| **ASML** | Internship- Logistics Time Studies | Wilton, CT, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship--Logistics-Time-Studies_J-00362150?utm_source=zapply) |
+| **ASML** | Internship - Logistics Time Studies | Wilton, CT, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Merritt Island, FL, United States | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291909?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Delray Beach, FL, United States | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291908?utm_source=zapply) |
