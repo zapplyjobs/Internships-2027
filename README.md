@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CLEAR** | Engineering Intern | New York, NY, United States | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=zapply) |
+| **CLEAR** | Engineering Intern | New York, NY, United States | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=zapply) |
 | **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027) | Palo Alto, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291769?utm_source=zapply) |
 | **Tesla** | Internship, Electrical Engineer, Manufacturing Test (Summer 2027) | Palo Alto, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291604?utm_source=zapply) |
@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boston Dynamics** | Atlas VLA Research Intern | Waltham | First seen 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317?utm_source=zapply) |
+| **Boston Dynamics** | Atlas VLA Research Intern | Waltham | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317?utm_source=zapply) |
 | **Tesla** | Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291226?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Design Engineer, Airbag & Steering (Summer 2027) | Fremont, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291745?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Design Engineer, Thermal Engineering (Summer 2027) | Fremont, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291635?utm_source=zapply) |
@@ -509,8 +509,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CLEAR** | Strategic Operations Intern | New York, New York, United States | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8506278?utm_source=zapply) |
-| **CLEAR** | Revenue Operations Intern | New York, New York, United States | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507392?utm_source=zapply) |
+| **CLEAR** | Strategic Operations Intern | New York, New York, United States | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8506278?utm_source=zapply) |
+| **CLEAR** | Revenue Operations Intern | New York, New York, United States | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507392?utm_source=zapply) |
 | **BAE Systems** | Electronic Systems Finance Intern III - Summer 2027 (Hybrid) | Fort Wayne, Indiana | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130393BR/Electronic-Systems-Finance-Intern-III-Summer-2027-Hybrid?utm_source=zapply) |
 | **Walmart** | Summer 2027  Intern: Field Supply Chain - Area Manager Corporate Intern | (USA) TX LANCASTER 08348 GROCERY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-LANCASTER-08348-GROCERY/Summer-2027--Intern--Field-Supply-Chain---Area-Manager-Corporate-Intern_R-2617828?utm_source=zapply) |
 | **Tesla** | Internship, Engineering, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292124?utm_source=zapply) |
@@ -625,7 +625,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) IN PLAINFIELD 06470... | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-PLAINFIELD-06470-NEIGHBORHOOD-MARKET/Pharmacy-Pre-Grad-Intern---WM_R-2554207?utm_source=zapply) |
 | **CLEAR** | Product Intern, Travel | New York, New York, United States | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=zapply) |
 | **CLEAR** | Product Intern, C1 | New York, New York, United States | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=zapply) |
-| **CLEAR** | Channel Partnerships MBA Intern | New York, New York, United States | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507032?utm_source=zapply) |
+| **CLEAR** | Channel Partnerships MBA Intern | New York, New York, United States | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507032?utm_source=zapply) |
 | **Tesla** | Internship, Powertrain & Energy Products, Manufacturing Engineering (Summer 2027) | Fremont, CA, United States | First seen 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291533?utm_source=zapply) |
 | **Tesla** | Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291227?utm_source=zapply) |
 | **Tesla** | Pathway to START Program (Spring 2027) | Raleigh, NC, United States | First seen 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291203?utm_source=zapply) |
