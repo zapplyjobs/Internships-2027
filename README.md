@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester,MA | 14m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285?utm_source=zapply) |
-| **CLEAR** | Product Intern, Travel | New York, New York, United States | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=zapply) |
-| **CLEAR** | Product Intern, C1 | New York, New York, United States | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=zapply) |
+| **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester,MA | 23m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285?utm_source=zapply) |
+| **CLEAR** | Product Intern, Travel | New York, New York, United States | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=zapply) |
+| **CLEAR** | Product Intern, C1 | New York, New York, United States | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=zapply) |
 | **CLEAR** | Channel Partnerships MBA Intern | New York, New York, United States | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507032?utm_source=zapply) |
 | **Tesla** | Internship, Powertrain & Energy Products, Manufacturing Engineering (Summer 2027) | Fremont, CA, United States | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291533?utm_source=zapply) |
 | **Tesla** | Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291227?utm_source=zapply) |
