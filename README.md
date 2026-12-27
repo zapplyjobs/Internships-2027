@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CLEAR** | Engineering Intern | New York, NY, United States | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=zapply) |
+| **CLEAR** | Engineering Intern | New York, NY, United States | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=zapply) |
 | **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
 | **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027) | Palo Alto, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291769?utm_source=zapply) |
@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291226?utm_source=zapply) |
+| **Tesla** | Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291226?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Design Engineer, Airbag & Steering (Summer 2027) | Fremont, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291745?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Design Engineer, Thermal Engineering (Summer 2027) | Fremont, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291635?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | UI/UX Designer Intern | Washington - Pullman | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/UI-UX-Designer-Intern_2026-24271?utm_source=zapply) |
@@ -620,13 +620,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester,MA | 33m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285?utm_source=zapply) |
-| **CLEAR** | Product Intern, Travel | New York, New York, United States | 36m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=zapply) |
-| **CLEAR** | Product Intern, C1 | New York, New York, United States | 36m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=zapply) |
+| **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester,MA | 38m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285?utm_source=zapply) |
+| **CLEAR** | Product Intern, Travel | New York, New York, United States | 41m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=zapply) |
+| **CLEAR** | Product Intern, C1 | New York, New York, United States | 42m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=zapply) |
 | **CLEAR** | Channel Partnerships MBA Intern | New York, New York, United States | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8507032?utm_source=zapply) |
-| **Tesla** | Internship, Powertrain & Energy Products, Manufacturing Engineering (Summer 2027) | Fremont, CA, United States | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291533?utm_source=zapply) |
-| **Tesla** | Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291227?utm_source=zapply) |
-| **Tesla** | Pathway to START Program (Spring 2027) | Raleigh, NC, United States | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291203?utm_source=zapply) |
+| **Tesla** | Internship, Powertrain & Energy Products, Manufacturing Engineering (Summer 2027) | Fremont, CA, United States | First seen 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291533?utm_source=zapply) |
+| **Tesla** | Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291227?utm_source=zapply) |
+| **Tesla** | Pathway to START Program (Spring 2027) | Raleigh, NC, United States | First seen 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291203?utm_source=zapply) |
 | **Parsons** | Civil Engineer Intern - Summer 2027 | GA, Atlanta, R187852 | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---GA-Atlanta/Civil-Engineer-Intern---Summer-2027_R187852?utm_source=zapply) |
 | **Parsons** | Bridge and Structural Intern | WA, Seattle, R187778 | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---WA-Seattle/Bridge-and-Structural-Intern_R187778?utm_source=zapply) |
 | **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036... | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WV-SOUTH-CHARLESTON-02036-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2685159?utm_source=zapply) |
