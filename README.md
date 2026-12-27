@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boston Dynamics** | Atlas VLA Research Intern | Waltham | First seen 36m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317?utm_source=zapply) |
+| **Boston Dynamics** | Atlas VLA Research Intern | Waltham | First seen 41m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317?utm_source=zapply) |
 | **Tesla** | Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291226?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Design Engineer, Airbag & Steering (Summer 2027) | Fremont, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291745?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Design Engineer, Thermal Engineering (Summer 2027) | Fremont, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291635?utm_source=zapply) |
