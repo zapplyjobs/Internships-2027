@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **BMO** | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | 58m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply) |
+| **BMO** | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply) |
 | **Google** | Data Scientist, Research Intern, PhD, Summer 2027 | United States | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/89965613241246406?utm_source=zapply) |
 | **Google** | Business Data Scientist Intern, PhD, Summer 2027 | United States | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/134577198026629830?utm_source=zapply) |
 | **ByteDance** | Machine Learning Engineer Intern (E-Commerce Risk Control)- 2027 Start (PhD) | San Jose, California | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7675478684795881781?utm_source=zapply) |
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Teledyne** | College Intern - Technical | Woodridge, IL | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433?utm_source=zapply) |
-| **BMO** | Analyst, Summer 2027 (Internship) - 10 Weeks | Chicago, IL | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031550?utm_source=zapply) |
-| **BMO** | Analyst, Summer 2027 (Internship) - 10 Weeks | New York, NY | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031554?utm_source=zapply) |
+| **Teledyne** | College Intern - Technical | Woodridge, IL | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433?utm_source=zapply) |
+| **BMO** | Analyst, Summer 2027 (Internship) - 10 Weeks | Chicago, IL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031550?utm_source=zapply) |
+| **BMO** | Analyst, Summer 2027 (Internship) - 10 Weeks | New York, NY | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031554?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Riverside, CA, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290601?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | West Covina, CA, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290599?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Montebello, CA, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290598?utm_source=zapply) |
