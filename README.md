@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Parsons** | Transportation Engineering Intern - Summer 2027 | KY, Louisville, R187975 | First seen 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---KY-Louisville/Transportation-Engineering-Intern---Summer-2027_R187975?utm_source=zapply) |
+| **Parsons** | Transportation Engineering Intern - Summer 2027 | KY, Louisville, R187975 | First seen 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---KY-Louisville/Transportation-Engineering-Intern---Summer-2027_R187975?utm_source=zapply) |
 | **CLEAR** | Engineering Intern | New York, NY, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=zapply) |
 | **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
 | **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
@@ -620,10 +620,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **BMO** | Analyst, Summer 2027 (Internship) - 10 Weeks | New York, NY | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031554?utm_source=zapply) |
-| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Riverside, CA, United States | First seen 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290601?utm_source=zapply) |
-| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | West Covina, CA, United States | First seen 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290599?utm_source=zapply) |
-| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Montebello, CA, United States | First seen 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290598?utm_source=zapply) |
+| **BMO** | Analyst, Summer 2027 (Internship) - 10 Weeks | New York, NY | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031554?utm_source=zapply) |
+| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Riverside, CA, United States | First seen 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290601?utm_source=zapply) |
+| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | West Covina, CA, United States | First seen 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290599?utm_source=zapply) |
+| **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Montebello, CA, United States | First seen 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290598?utm_source=zapply) |
 | **Ascension** | CT Technologist Intern | Murfreesboro, TN | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38739EXTERNALENUS/CT-Technologist-Intern?utm_source=zapply) |
 | **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) KY ASHLAND 01426 WM SUPER | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-KY-ASHLAND-01426-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2659061-1?utm_source=zapply) |
 | **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) IN SPENCER 00996 WAL-MART | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-SPENCER-00996-WAL-MART/Pharmacy-Pre-Grad-Intern---WM_R-2660790?utm_source=zapply) |
