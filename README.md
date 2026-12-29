@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Woven by Toyota** | Software Engineer, Tooling (Internship) | Ann Arbor, MI | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296?utm_source=zapply) |
+| **Woven by Toyota** | Software Engineer, Tooling (Internship) | Ann Arbor, MI | 40m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296?utm_source=zapply) |
 | **Trinzic** | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring Maryland | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571?utm_source=zapply) |
 | **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241?utm_source=zapply) |
 | **OCLC** | Software Engineer Intern | Dublin, OH / Hybrid | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994?utm_source=zapply) |
@@ -509,8 +509,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TTM Technologies** | Supply Chain Intern - Summer 2027 | Syracuse, NY | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Supply-Chain-Intern---Summer-2027_R19873?utm_source=zapply) |
-| **Crane Co.** | Finance Intern | Piqua, Ohio | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Piqua-Ohio/Finance-Intern_JR103215?utm_source=zapply) |
+| **TTM Technologies** | Supply Chain Intern - Summer 2027 | Syracuse, NY | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Supply-Chain-Intern---Summer-2027_R19873?utm_source=zapply) |
+| **Crane Co.** | Finance Intern | Piqua, Ohio | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Piqua-Ohio/Finance-Intern_JR103215?utm_source=zapply) |
 | **Tesla** | Internship, Packaging Engineer, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292128?utm_source=zapply) |
 | **PTC** | Events Marketing Intern (2027) | Boston, MA, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Events-Marketing-Intern--2027-_JR113388?utm_source=zapply) |
 | **Becton Dickinson** | Finance Intern | USA GA - Covington BMD | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-GA---Covington-BMD/Finance-Intern_R-563104?utm_source=zapply) |
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **M&T Bank** | 2027 Corporate Summer Internship Program- Corporate Banking | Boston, MA | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Boston-MA/XMLNAME-2027-Corporate-Summer-Internship-Program--Corporate-Banking_R92505?utm_source=zapply) |
-| **Motorola Solutions** | Enterprise Solution Specialist Co-Op | Chicago, IL, More... | 43m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Enterprise-Solution-Specialist-Co-Op_R71525?utm_source=zapply) |
-| **CVS Health** | Pharmacy Intern | IL - Chicago | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Chicago/Pharmacy-Intern_R1142221?utm_source=zapply) |
+| **M&T Bank** | 2027 Corporate Summer Internship Program- Corporate Banking | Boston, MA | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Boston-MA/XMLNAME-2027-Corporate-Summer-Internship-Program--Corporate-Banking_R92505?utm_source=zapply) |
+| **Motorola Solutions** | Enterprise Solution Specialist Co-Op | Chicago, IL, More... | 48m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Enterprise-Solution-Specialist-Co-Op_R71525?utm_source=zapply) |
+| **CVS Health** | Pharmacy Intern | IL - Chicago | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Chicago/Pharmacy-Intern_R1142221?utm_source=zapply) |
 | **Microsoft** | Customer Success Account Mgmt INTERN | United States | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557041301?utm_source=zapply) |
 | **KLA** | LKS Training Development Intern - NPI Products | Phoenix, AZ | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/LKS-Training-Development-Intern---NPI-Products_2643692-1?utm_source=zapply) |
 | **JLL** | Consulting Summer 2027 Internship – Pleasanton, CA | San Francisco, CA | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Consulting-Summer-2027-Internship---Pleasanton--CA_REQ554692-1?utm_source=zapply) |
