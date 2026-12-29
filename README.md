@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Electrical Engineer, High Speed Hardware Design, Optimus (Winter/Spring 2027) | Palo Alto, CA, United States | First seen 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289951?utm_source=zapply) |
+| **Tesla** | Internship, Electrical Engineer, High Speed Hardware Design, Optimus (Winter/Spring 2027) | Palo Alto, CA, United States | First seen 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289951?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Electrical Engineering Intern | Colorado - Lakewood | First seen 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Electrical-Engineering-Intern_2026-23433?utm_source=zapply) |
 | **NVIDIA** | Physical AI Technical Marketing Engineering Intern, Events and Program - Fall 2027 | US, CA, Santa Clara | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152?utm_source=zapply) |
 | **Conagra Brands** | Engineering Internship | Russellville, Arkansas | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859?utm_source=zapply) |
@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Mechanical Design Engineer, Terafab (Summer 2027) | Hawthorne, CA, United States | First seen 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293946?utm_source=zapply) |
+| **Tesla** | Internship, Mechanical Design Engineer, Terafab (Summer 2027) | Hawthorne, CA, United States | First seen 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293946?utm_source=zapply) |
 | **Microsoft** | Research Intern - AI Frameworks | Redmond, Washington, United States | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557167996?utm_source=zapply) |
 | **Draper** | UI/UX Design Intern (Summer 2027) | Cambridge, MA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1?utm_source=zapply) |
 | **Boston Dynamics** | Atlas VLA Research Intern | Waltham | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317?utm_source=zapply) |
@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Packaging Engineer, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292128?utm_source=zapply) |
+| **Tesla** | Internship, Packaging Engineer, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292128?utm_source=zapply) |
 | **PTC** | Events Marketing Intern (2027) | Boston, MA, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Events-Marketing-Intern--2027-_JR113388?utm_source=zapply) |
 | **Generac** | HR Intern | Waukesha, WI - USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/HR-Intern_JR18752-1?utm_source=zapply) |
 | **Becton Dickinson** | Finance Intern | USA GA - Covington BMD | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-GA---Covington-BMD/Finance-Intern_R-563104?utm_source=zapply) |
@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **M&T Bank** | 2027 Corporate Summer Internship Program- Corporate Banking | Boston, MA | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Boston-MA/XMLNAME-2027-Corporate-Summer-Internship-Program--Corporate-Banking_R92505?utm_source=zapply) |
-| **CVS Health** | Pharmacy Intern | IL - Chicago | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Chicago/Pharmacy-Intern_R1142221?utm_source=zapply) |
+| **M&T Bank** | 2027 Corporate Summer Internship Program- Corporate Banking | Boston, MA | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Boston-MA/XMLNAME-2027-Corporate-Summer-Internship-Program--Corporate-Banking_R92505?utm_source=zapply) |
+| **CVS Health** | Pharmacy Intern | IL - Chicago | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Chicago/Pharmacy-Intern_R1142221?utm_source=zapply) |
 | **Microsoft** | Customer Success Account Mgmt INTERN | United States | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557041301?utm_source=zapply) |
 | **KLA** | LKS Training Development Intern - NPI Products | Phoenix, AZ | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/LKS-Training-Development-Intern---NPI-Products_2643692-1?utm_source=zapply) |
 | **JLL** | Consulting Summer 2027 Internship – Pleasanton, CA | San Francisco, CA | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Consulting-Summer-2027-Internship---Pleasanton--CA_REQ554692-1?utm_source=zapply) |
@@ -630,9 +630,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Johnson & Johnson** | Athens Manufacturing, Summer 2027 Co-Op | Athens, Georgia, United States... | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Project Manager Intern | Washington - Pullman | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Manager-Intern_2026-26471?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Project Management Intern | Washington - Pullman | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Management-Intern_2026-26470-1?utm_source=zapply) |
-| **Tesla** | Internship, Controls Engineer, Terafab (Summer 2027) | Hawthorne, CA, United States | First seen 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293945?utm_source=zapply) |
-| **Tesla** | Internship, Chemical Engineer, Cell Engineering (Summer 2027) | Fremont, CA, United States | First seen 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293631?utm_source=zapply) |
-| **Tesla** | Internship, HR & People Teams (Winter/Spring 2027) | AUSTIN, TX, United States | First seen 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289907?utm_source=zapply) |
+| **Tesla** | Internship, Controls Engineer, Terafab (Summer 2027) | Hawthorne, CA, United States | First seen 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293945?utm_source=zapply) |
+| **Tesla** | Internship, Chemical Engineer, Cell Engineering (Summer 2027) | Fremont, CA, United States | First seen 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293631?utm_source=zapply) |
+| **Tesla** | Internship, HR & People Teams (Winter/Spring 2027) | AUSTIN, TX, United States | First seen 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289907?utm_source=zapply) |
 | **Formlabs** | Social Media Producer Intern (Summer 2027) | Somerville, MA | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789&utm_source=zapply) |
 | **Smiths Group** | Customer Reliability Engineer Intern (PT) | Port Arthur, TX | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SmithsGroup2/744000169175189?utm_source=zapply) |
 | **Johnson & Johnson** | GTO Manufacturing Engineering Co-op, Summer 2027 | Cornelia, Georgia, United... | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Cornelia-Georgia-United-States-of-America/GTO-Manufacturing-Engineering-Co-op--Summer-2027_R-103371?utm_source=zapply) |
