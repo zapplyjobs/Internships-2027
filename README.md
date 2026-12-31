@@ -16,7 +16,7 @@
 <p align="center">🚀 Internships across tech, business, healthcare, and more for students, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-10443-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-10442-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Hardware%20%26%20Engineering-1207-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware & Engineering">
   <img src="https://img.shields.io/badge/Companies-641-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276?utm_source=zapply) |
+| **State Street** | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276?utm_source=zapply) |
 | **BMO** | Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks | Chicago, IL, USA | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply) |
 | **Philips** | Intern – Data AI/ML Engineering – Plymouth, MN – Summer 2027 | Plymouth, Minnesota, United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Data-AI-ML-Engineering---Plymouth--MN---Summer-2027_590404?utm_source=zapply) |
 | **Institute for Foundation Models** | AI Research Intern - Product | Sunnyvale, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8?utm_source=zapply) |
@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **RE/SPEC Inc.** | Student Engineering Intern - Mechanical | Juneau, AK | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RESPECInc/744000169430719?utm_source=zapply) |
+| **RE/SPEC Inc.** | Student Engineering Intern - Mechanical | Juneau, AK | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RESPECInc/744000169430719?utm_source=zapply) |
 | **Moog** | Intern, Electrical Engineering | Torrance, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Engineering_R-26-21444?utm_source=zapply) |
 | **Moog** | Intern, Electrical Engineering | Buffalo, NY | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-22009?utm_source=zapply) |
 | **Moog** | Intern, Electrical Engineering | Torrance, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19824?utm_source=zapply) |
@@ -309,7 +309,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Tesla** | Internship, Electrical Engineer, High Speed Hardware Design, Optimus (Winter/Spring 2027) | Palo Alto, CA, United States | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289951?utm_source=zapply) |
 | **Stantec** | Civil Engineering Internship - Infrastructure (Summer 2027) | Okemos, MI, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008180?utm_source=zapply) |
 | **Stantec** | Civil Engineering Internship - Community Development (Summer 2027) | Minneapolis, MN, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008526?utm_source=zapply) |
-| **Schweitzer Engineering Laboratories** | Electrical Engineering Intern | Colorado - Lakewood | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Electrical-Engineering-Intern_2026-23433?utm_source=zapply) |
+| **Schweitzer Engineering Laboratories** | Electrical Engineering Intern | Colorado - Lakewood | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Electrical-Engineering-Intern_2026-23433?utm_source=zapply) |
 | **Conagra Brands** | Engineering Internship | Russellville, Arkansas | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859?utm_source=zapply) |
 | **TTM Technologies** | Mechanical Engineering Intern - Summer 2027 | Syracuse, NY | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Mechanical-Engineering-Intern---Summer-2027_R19703?utm_source=zapply) |
 | **NVIDIA** | Physical AI Technical Marketing Engineering Intern, Events and Program - Fall 2027 | US, CA, Santa Clara | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152?utm_source=zapply) |
@@ -620,11 +620,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Chesterland | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Chesterland/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144269?utm_source=zapply) |
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Willoughby | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Willoughby/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144265?utm_source=zapply) |
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Painesville | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Painesville/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144262?utm_source=zapply) |
-| **Intuitive** | Strategic Funding & Patient Access Intern | Sunnyvale, CA | 46m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000169534839?utm_source=zapply) |
-| **Samsung Research America Internship** | 2027 Summer Intern, AI Wireless Research | 6105 Tennyson Pkwy, Suite 300,... | 55m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002?utm_source=zapply) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Chesterland | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Chesterland/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144269?utm_source=zapply) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Willoughby | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Willoughby/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144265?utm_source=zapply) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Painesville | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Painesville/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144262?utm_source=zapply) |
+| **Intuitive** | Strategic Funding & Patient Access Intern | Sunnyvale, CA | 57m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000169534839?utm_source=zapply) |
+| **Samsung Research America Internship** | 2027 Summer Intern, AI Wireless Research | 6105 Tennyson Pkwy, Suite 300,... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002?utm_source=zapply) |
 | **Samsung Research America Internship** | 2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence | 6105 Tennyson Pkwy, Suite 300,... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Spring 2027) | LEAGUE CITY, TX, United States | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292923?utm_source=zapply) |
 | **Tesla** | Internship, Collision Technician Trainee (Winter 2027) | Plano, TX, United States | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289091?utm_source=zapply) |
@@ -806,7 +806,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 10443 current opportunities from 641 companies**
+**🎯 10442 current opportunities from 641 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
