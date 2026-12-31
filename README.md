@@ -66,7 +66,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Nuro** | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California ( | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nuro.ai/careersitem?gh_jid=8470421&utm_source=zapply) |
-| **Tesla** | Internship, Electrical Engineer, Embedded Systems & Test Engineering, Supply Chain (Summer 2027) | PALO ALTO, CA, United States | First seen 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292731?utm_source=zapply) |
+| **Tesla** | Internship, Electrical Engineer, Embedded Systems & Test Engineering, Supply Chain (Summer 2027) | PALO ALTO, CA, United States | First seen 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292731?utm_source=zapply) |
 | **Woven by Toyota** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd?utm_source=zapply) |
 | **Skydio** | Embedded Software Engineer Intern - Fall 2027 | San Mateo, California, United... | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260?utm_source=zapply) |
 | **Stellar Science** | Scientific Software Developer Paid Co-op/Internship | Albuquerque, NM | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stellarscience.applytojob.com/apply/my4AC4VXHI/Scientific-Software-Developer-Paid-CoopInternship?utm_source=zapply) |
@@ -399,7 +399,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Boston Scientific** | Quality Design Assurance Engineer Intern | United States   N/A | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814257339?utm_source=zapply) |
-| **Tesla** | Internship, Robotics Mechanical Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/288688?utm_source=zapply) |
+| **Tesla** | Internship, Robotics Mechanical Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/288688?utm_source=zapply) |
 | **Microsoft** | Research Intern - Large Language Model Foundations | Redmond, Washington, United States | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557168603?utm_source=zapply) |
 | **Crane Co.** | Design Engineer Co-op | Spartanburg, South Carolina | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Spartanburg-South-Carolina/Design-Engineer-Co-op_JR102425?utm_source=zapply) |
 | **ByteDance** | Research Scientist - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD) | San Jose, California | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7702155940239264005?utm_source=zapply) |
@@ -510,7 +510,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003?utm_source=zapply) |
-| **Tesla** | Internship, Program Manager, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292127?utm_source=zapply) |
+| **Tesla** | Internship, Program Manager, Supply Chain (Summer 2027) | Fremont, CA, United States | First seen 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292127?utm_source=zapply) |
 | **Rocket Lab** | Spacecraft Operations Intern Summer 2027 | Littleton, CO | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8246878003?utm_source=zapply) |
 | **Uline** | Human Resources Internship - Summer 2027 | Pleasant Prairie, WI | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Human-Resources-Internship---Summer-2027_R269846?utm_source=zapply) |
 | **Granite Construction** | Strategy and Corporate Development Intern | Watsonville, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/Corporate-Development--M-A--Intern_R0000008547?utm_source=zapply) |
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Service Technician Trainee (Spring 2027) | LEAGUE CITY, TX, United States | First seen 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292923?utm_source=zapply) |
-| **Tesla** | Internship, Collision Technician Trainee (Winter 2027) | Plano, TX, United States | First seen 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289091?utm_source=zapply) |
-| **Tesla** | Internship, Collision Technician Trainee (Winter 2027) | Dallas, TX, United States | First seen 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289090?utm_source=zapply) |
+| **Tesla** | Internship, Service Technician Trainee (Spring 2027) | LEAGUE CITY, TX, United States | First seen 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292923?utm_source=zapply) |
+| **Tesla** | Internship, Collision Technician Trainee (Winter 2027) | Plano, TX, United States | First seen 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289091?utm_source=zapply) |
+| **Tesla** | Internship, Collision Technician Trainee (Winter 2027) | Dallas, TX, United States | First seen 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289090?utm_source=zapply) |
 | **Kroger** | Pharmacy/Pharmacist Student/Intern | Lafayette, IN, United States | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/226437?utm_source=zapply) |
 | **Ascension** | Nurse Intern Observation Telemetry | Wichita, KS | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS40499EXTERNALENUS/Nurse-Intern-Observation-Telemetry?utm_source=zapply) |
 | **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | DeSoto, Texas | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.kohls.com/job/R508039/Early-Talent-2027-E-Fulfillment-Centers-Leadership-Management-Internship?utm_source=zapply) |
