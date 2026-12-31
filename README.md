@@ -16,7 +16,7 @@
 <p align="center">🚀 Internships across tech, business, healthcare, and more for students, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-10439-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-10437-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Hardware%20%26%20Engineering-1209-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware & Engineering">
   <img src="https://img.shields.io/badge/Companies-640-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -620,13 +620,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Sidney | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Sidney/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144304?utm_source=zapply) |
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Brunswick | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Brunswick/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144298?utm_source=zapply) |
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Norton | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Norton/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144295?utm_source=zapply) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Sidney | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Sidney/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144304?utm_source=zapply) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Brunswick | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Brunswick/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144298?utm_source=zapply) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | OH - Norton | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Norton/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1144295?utm_source=zapply) |
 | **Leidos** | Technical Intern | Remote, US | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Remote-US/Technical-Intern_R-00199432?utm_source=zapply) |
 | **Genentech** | 2027 Summer Intern - Roche R&D Autonomous Lab Accelerator | South San Francisco | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632?utm_source=zapply) |
 | **Intuitive** | Strategic Funding & Patient Access Intern | Sunnyvale, CA | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000169536417?utm_source=zapply) |
-| **Samsung Research America Internship** | 2027 Summer Intern, AI Wireless Research | 6105 Tennyson Pkwy, Suite 300,... | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002?utm_source=zapply) |
+| **Samsung Research America Internship** | 2027 Summer Intern, AI Wireless Research | 6105 Tennyson Pkwy, Suite 300,... | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002?utm_source=zapply) |
 | **Samsung Research America Internship** | 2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence | 6105 Tennyson Pkwy, Suite 300,... | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Spring 2027) | LEAGUE CITY, TX, United States | First seen 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292923?utm_source=zapply) |
 | **Tesla** | Internship, Collision Technician Trainee (Winter 2027) | Plano, TX, United States | First seen 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289091?utm_source=zapply) |
@@ -806,7 +806,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 10439 current opportunities from 640 companies**
+**🎯 10437 current opportunities from 640 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
