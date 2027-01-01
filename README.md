@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Northrop Grumman** | 2027 Quality Engineering Intern - Sunnyvale CA | United States-California-Sunnyvale | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071?utm_source=zapply) |
+| **Northrop Grumman** | 2027 Quality Engineering Intern - Sunnyvale CA | United States-California-Sunnyvale | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071?utm_source=zapply) |
 | **Boston Scientific** | Supplier Quality Engineer Intern | Arden Hills US-MN, United... | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814109950?utm_source=zapply) |
 | **Boston Dynamics** | Systems Test Engineer Co-Op | Waltham | First seen 16h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565?utm_source=zapply) |
 | **Nuro** | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California ( | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nuro.ai/careersitem?gh_jid=8470421&utm_source=zapply) |
@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Northrop Grumman** | 2027 Electrical Engineer Intern - Linthicum MD | United States-Maryland-Linthicum | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Electrical-Engineer-Intern---Linthicum-MD_R10256774?utm_source=zapply) |
+| **Northrop Grumman** | 2027 Electrical Engineer Intern - Linthicum MD | United States-Maryland-Linthicum | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Electrical-Engineer-Intern---Linthicum-MD_R10256774?utm_source=zapply) |
 | **RE/SPEC Inc.** | Student Engineering Intern - Mechanical | Juneau, AK | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RESPECInc/744000169430719?utm_source=zapply) |
 | **Apex Engineering Group** | Civil Engineering Intern | (Multiple States) | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apexengineeringgroup.applytojob.com/apply/Guq9FCZdG9/Civil-Engineering-Intern?utm_source=zapply) |
 | **Aerotech, Inc.** | Mechanical Engineering Internship or Co-op 2027 | Pittsburgh, PA | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aerotech.applytojob.com/apply/4jCpoo8uKA/Mechanical-Engineering-Internship-Or-Coop-2027?utm_source=zapply) |
@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Microsoft** | Research Intern - Azure Research - Systems | Redmond, Washington, United States | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557168499?utm_source=zapply) |
+| **Microsoft** | Research Intern - Azure Research - Systems | Redmond, Washington, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557168499?utm_source=zapply) |
 | **Boston Scientific** | Quality Design Assurance Engineer Intern | United States   N/A | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814257339?utm_source=zapply) |
 | **Tesla** | Internship, Robotics Mechanical Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/288688?utm_source=zapply) |
 | **Microsoft** | Research Intern - Large Language Model Foundations | Redmond, Washington, United States | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557168603?utm_source=zapply) |
@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Northrop Grumman** | 2027 Process & Product Engineer Intern - Redondo Beach CA | United... | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623?utm_source=zapply) |
-| **CVS Health** | Pharmacy Intern - Grad | 01039 - South Carolina CVS... | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/01039---South-Carolina-CVS-Pharmacy-LLC/Pharmacy-Intern---Grad_R0996101?utm_source=zapply) |
+| **Northrop Grumman** | 2027 Process & Product Engineer Intern - Redondo Beach CA | United... | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623?utm_source=zapply) |
+| **CVS Health** | Pharmacy Intern - Grad | 01039 - South Carolina CVS... | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/01039---South-Carolina-CVS-Pharmacy-LLC/Pharmacy-Intern---Grad_R0996101?utm_source=zapply) |
 | **Wells Fargo** | 2028 Corporate Banking Summer Internship – Early Careers (Houston) | HOUSTON, TX | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/HOUSTON-TX/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers--Houston-_R-592623-1?utm_source=zapply) |
 | **Wells Fargo** | 2028 CIB Chief Operating Office Summer Internship – Early Careers (Charlotte) | CHARLOTTE, NC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/CHARLOTTE-NC/XMLNAME-2028-CIB-Chief-Operating-Office-Summer-Internship---Early-Careers--Charlotte-_R-592589-1?utm_source=zapply) |
 | **Wells Fargo** | 2028 CIB Chief Operating Office Summer Internship – Early Careers (New York) | NEW YORK, NY | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/NEW-YORK-NY/XMLNAME-2028-CIB-Chief-Operating-Office-Summer-Internship---Early-Careers--New-York-_R-592594-1?utm_source=zapply) |
