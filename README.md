@@ -823,7 +823,6 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 - **Third-party listings & facts:** Underlying job facts belong to no one exclusively; employer job titles, descriptions, logos, and trademarks belong to their respective owners. Always confirm details on the employer's official page.
 - **Estimated fields:** Automated tags (level, visa, skills, work mode) are provided **as-is** without warranty.
 - **Trademarks & contact:** Factual attribution when linking is fine; do not use Zapply's logo or imply endorsement without written permission. Prior git commits carried superseded terms (preserved in git history). Inquiries: open an issue or email `support@zapply.jobs`.
-
 ---
 
 **Last Updated**: January 2, 2027
