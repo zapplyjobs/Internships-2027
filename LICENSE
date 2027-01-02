@@ -1,47 +1,78 @@
-Data usage terms for this repository
-====================================
+Zapply Job Board Repository - All Rights Reserved (Personal Use Only)
 
-STATUS 2026-10-06: the operative reuse terms for this repository are the
-"Data & Reuse" section of the README (free use including commercial, with
-link-back + credit; no resubmission of listings to third-party aggregators
-or feeds; enrichment fields are automated estimates provided as-is). The
-Creative Commons BY-NC-SA 4.0 text below applied to copies taken before
-the licence change on 2026-10-06 and continues to govern those copies.
+Copyright (c) 2025-2027 Zapply LLC ("Zapply"). All rights reserved.
+Effective Date: 2027-01-01
 
-Job listings are public information provided by employers, who remain
-responsible for their accuracy. The compilation and the added data fields
-are by Zapply. You may use the name Zapply to attribute the data; please
-do not use the Zapply logo or imply endorsement without written permission.
+1. Scope of Rights & What Zapply Claims
+This notice governs all original content authored or curated by Zapply in
+this repository published on or after the Effective Date, including original
+documentation, README prose, visual presentation, taxonomy, guide text,
+original commentary, and any protectable original selection, coordination,
+or arrangement (collectively, the "Zapply Content").
 
-Questions or a different use? Open an issue. We say yes more often than not.
+Zapply makes no claim of ownership over:
+- underlying factual information about job openings (employer name, role
+  title, location, posted date, or outbound application URL); or
+- third-party employer job descriptions, trademarks, or logos, all of which
+  belong to their respective owners.
 
----
+2. No License Granted (No Commercial Use; No Competing Reuse)
+Except for the limited permissions in Sections 3 and 4, NO license or right
+is granted - expressly, by implication, or otherwise - to copy, reproduce,
+republish, mirror, syndicate, redistribute, modify, sell, create derivative
+works from, or use any Zapply Content for:
+- any commercial purpose (including paid products, subscriptions, lead
+  generation, SaaS platforms, ad-supported sites, recruiting services, or
+  data resale); or
+- any competing, mirrored, or third-party job board, aggregator, feed, or
+  dataset, whether commercial or non-commercial.
 
-PRIOR LICENSE (verbatim; applies to copies taken before the licence change
-on 2026-10-06):
+This repository is NOT open source and is NOT licensed under MIT, Creative
+Commons, PolyForm, or any similar license.
 
-Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License
+3. Personal Job-Search Use
+You may view this repository and use the links provided strictly for your
+own personal, non-commercial job search.
 
-Copyright (c) 2025 Zapply
+4. GitHub Platform Rights
+Solely as required by GitHub's Terms of Service for publicly hosted
+repositories (Sections D.4 and D.5), GitHub and GitHub users receive only
+the limited on-platform rights to view, host, and fork this repository
+within GitHub's functionality. Zapply grants no separate AI-training,
+commercial, or off-GitHub mirroring or redistribution rights to any third
+party.
 
-This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+5. Trademarks
+"Zapply," the Zapply logo, and related branding are trademarks of Zapply
+LLC. Factual attribution when linking to this repository is permitted; using
+Zapply's name, logo, or branding to suggest affiliation, sponsorship, or
+endorsement requires prior written permission.
 
-You are free to:
-- Share — copy and redistribute the material in any medium or format
-- Adapt — remix, transform, and build upon the material
+6. Estimates, Third-Party Links & Disclaimers
+Automated or estimated enrichment fields (such as level, domain, work mode,
+visa sponsorship, or skill tags) and outbound links are provided "AS IS,"
+WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Always verify job details
+on the employer's official posting.
 
-Under the following terms:
-- Attribution — You must give appropriate credit to Zapply, provide a link to the license, and indicate if changes were made.
-- NonCommercial — You may not use the material for commercial purposes.
-- ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
-- No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+7. Inquiries, Corrections & Takedowns
+- Written permission inquiries (no license is implied): support@zapply.jobs
+  (or open a GitHub issue in this repository).
+- Employer listing corrections, trademark notices, or copyright/DMCA
+  notices: admin@zapply.jobs (per organization SECURITY.md).
 
-This is a human-readable summary of (and not a substitute for) the license.
+8. Reservation of Rights
+Zapply reserves all rights not expressly granted here and may modify these
+terms or restrict future repository access at any time.
 
-Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
-
-COMMERCIAL LICENSING:
-For commercial use inquiries, please contact: hello@zapply.com
-Contact corrected 2026-12-29: the address above is retired; commercial use inquiries about copies under this prior license go to support@zapply.jobs. The terms above are unchanged.
-
-THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+------------------------------------------------------------------------
+HISTORICAL NOTICE (NON-OPERATIVE - SUPERSEDED GOING FORWARD)
+This Effective Date update applies prospectively only and does not revoke
+any irrevocable rights already granted for copies lawfully obtained from
+earlier git commits:
+- Commits before 2026-10-06 (seven flagship boards; prior baseline commit
+  pinned in git history) carried CC BY-NC-SA 4.0.
+- Commits from 2026-10-06 through 2027-01-01 carried a superseded README
+  "Data & Reuse" notice (preserved in git history).
+- Prior notices referencing the retired zapply.com domain are inactive;
+  inquiries regarding copies from prior commits go to support@zapply.jobs.
+------------------------------------------------------------------------
